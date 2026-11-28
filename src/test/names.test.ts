@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { afterEach, test } from 'node:test'
 import { setTimeout as sleep } from 'node:timers/promises'
+import { labelsIn } from '#test/markdown'
 import { closeWorlds, world } from '#test/world'
 
 afterEach(closeWorlds)
@@ -25,14 +26,13 @@ test('each code is named by its own attribute: the same 2 is concrete, a pitched
   const { client } = await world()
   const answer = await client.call('nt_building', { id: '64734229290313' })
   assert.equal(answer.isError, false, answer.text)
-  const materials = answer.json.materials as Record<string, string>
-  const utilities = answer.json.utilities as Record<string, string>
-  assert.equal(materials.foundation, 'Betonas')
-  assert.equal(materials.roof_frame, 'Šlaitinis')
-  assert.equal(materials.roofing, 'Metalas')
-  assert.equal(materials.floor, 'Parketas')
-  assert.equal(materials.interior_finish, 'Dažai')
-  assert.equal(utilities.stove, 'Elektrinė')
+  const materials = labelsIn(answer.text, 'Materials')
+  assert.equal(materials.get('Foundation'), 'Betonas')
+  assert.equal(materials.get('Roof frame'), 'Šlaitinis')
+  assert.equal(materials.get('Roofing'), 'Metalas')
+  assert.equal(materials.get('Floor'), 'Parketas')
+  assert.equal(materials.get('Interior finish'), 'Dažai')
+  assert.equal(labelsIn(answer.text, 'Utilities').get('Stove'), 'Elektrinė')
   // Attribute 202 (Medžiaga, an engineering structure's material) names 2 too, and is no building's.
   assert.doesNotMatch(answer.text, /Gelžbetonis su|Plienas/)
 })

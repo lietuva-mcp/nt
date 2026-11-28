@@ -39,7 +39,7 @@ test('a server fault is asked once more and answered when it passes', async () =
     register.fault = fault
     const answer = await client.call('nt_building', HOUSE)
     assert.equal(answer.isError, false, `${fault}: ${answer.text}`)
-    assert.equal(answer.json.id, HOUSE.id)
+    assert.match(answer.text, /^## Building 64734229290313\n/)
     assert.equal(register.asked('NtrPastatas?'), 2, `${fault} was not asked again once`)
   }
 })
@@ -97,7 +97,7 @@ test('a redirect on the origin is followed, in its own turn', async () => {
   register.redirects = 1
   const answer = await client.call('nt_building', HOUSE)
   assert.equal(answer.isError, false, answer.text)
-  assert.equal(answer.json.id, HOUSE.id)
+  assert.match(answer.text, /^## Building 64734229290313\n/)
   assert.equal(register.asked('NtrPastatas?'), 2)
   const [first = 0, second = 0] = register.arrived
   assert.ok(
