@@ -1,6 +1,7 @@
 import type { Config } from '#config'
 import { ConfigError } from '#errors/config-error'
 import { McpServer } from '#mcp/server'
+import { buildingsFindTool, landPlotsFindTool } from '#ntr/find-tools'
 import { Register } from '#ntr/register'
 import { buildingTool, landPlotTool } from '#ntr/tools'
 import { Spinta } from '#site/spinta'
@@ -19,6 +20,8 @@ export function serverFor(config: Config): McpServer {
   return new McpServer({ name: 'nt', version: VERSION, instructions: INSTRUCTIONS }, [
     buildingTool(reading),
     landPlotTool(reading),
+    buildingsFindTool(reading),
+    landPlotsFindTool(reading),
   ])
 }
 

@@ -2,9 +2,9 @@
 
 [![ci](https://github.com/lietuva-mcp/nt/actions/workflows/ci.yml/badge.svg)](https://github.com/lietuva-mcp/nt/actions/workflows/ci.yml)
 
-Lithuania's Real Estate Register (Nekilnojamojo turto registras) for Claude and any MCP client. Ask "when was
-building 64734229290313 built, and what are its walls?" or "what is land plot 34840309324 used for?", and it reads
-Registrų centras' open data on get.data.gov.lt.
+Lithuania's Real Estate Register (Nekilnojamojo turto registras) for Claude and any MCP client. Ask "how many
+single-family houses of energy class A++ were finished in Kauno rajono sav. in 2024?", then "what are the walls of
+the first one?", and it reads Registrų centras' open data on get.data.gov.lt.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
@@ -16,9 +16,14 @@ Zero dependencies: Node's own `fetch`, and nothing else.
 | --- | --- |
 | `nt_building` | One building by its id: type and purpose, structure category, municipality and eldership, floors, the years its construction started and was completed and of any modernisation, energy performance class, areas in m², premises formed in it, utilities (heating, water supply, sewage, gas, hot water, electricity, stove, bathroom, ventilation) and the materials of its foundation, walls, partitions, roof, ceiling, floor, finishes, windows and doors. |
 | `nt_land_plot` | One land plot by its id: purpose, municipality and eldership, area, land use in hectares (farming land and of it arable land, gardens, meadows; forest, roads, built-up land, water; other land and of it trees, swamps, damaged and unused land), drained and irrigated land, and the productivity score of its farming land. |
+| `nt_buildings_find` | Buildings in one municipality, optionally in one eldership, of one type and purpose, completed within a range of years, of one energy class, of a number of floors: how many match, an exact count, and a table of the first 10 (up to 50) with their id, type, purpose, year completed, energy class, floors and areas. |
+| `nt_land_plots_find` | Land plots in one municipality, optionally in one eldership, of one purpose, within a range of area: how many match, an exact count, and a table of the first 10 (up to 50) with their id, purpose, area, farming land, forest, built-up land and productivity score. |
 
-The answer is Markdown: a heading naming the id, `**Label:** value` lines under a heading per group (areas,
-premises, utilities, materials; a plot's land use), and the source on the last line. Values are the register's own
+The answer is Markdown. A building or plot: a heading naming the id, `**Label:** value` lines under a heading per
+group (areas, premises, utilities, materials; a plot's land use), and the source on the last line. A find: a heading
+saying how many match and how many are shown, a table of them, and the source; nothing found is one sentence. A
+find's count is exact, counted by the API with the same filters; its rows are a sample in the API's own order, not
+the newest, largest or most relevant. Values are the register's own
 Lithuanian names, every code decoded by the register's classifiers: walls `19` is `Blokeliai`, energy class `1` is
 `A++`. A part the register does not describe is `—`; a building's group it describes no part of is left out.
 
@@ -26,8 +31,8 @@ Lithuanian names, every code decoded by the register's classifiers: walls `19` i
 digits, that no document carries. It does not publish unique numbers (unikalus Nr., such as `4400-1234-5678`),
 addresses or owners, and the address register's open data does not link an address to a building or plot either
 way. So a building cannot be looked up here by the number on its documents or by its address: asked for a unique
-number, the tools say so. The ids are in the open data itself, at `datasets/gov/rc/ntr/ntr_pastatai` and
-`datasets/gov/rc/ntr/ntr_zemes_sklypai` on get.data.gov.lt.
+number, the tools say so. The finds are the way in: by municipality and what the register holds about a building or
+plot, and then its id.
 
 What it does not do: name owners (they are not in the open data), read premises or engineering structures, or log
 in to anything. A plot's way of use (naudojimo būdas) is declared in the data but empty in every row, so it is not
@@ -65,8 +70,9 @@ Any other MCP client: run `npx -y @lietuva-mcp/nt` as a stdio server.
   its user agent.
 - **It is paced.** At most one request every 250 ms, the first at once, as
   [lietuva-mcp/jar](https://github.com/lietuva-mcp/jar) found the same API needs. A call whose turn is more than
-  five seconds off is refused, not queued. A building or plot is one request; the first call also reads the
-  classifiers, six more.
+  five seconds off is refused, not queued. A building or plot is one request, a find two (its count, then its first
+  rows, the rows not asked for where none match); the first call also reads the classifiers, six more. A find never
+  pages through a table.
 - **It takes no for an answer.** The API fails a request with 500, 502 or 504 now and then by itself, so that one
   request is sent once more, in its turn, and no more. A refusal (403, 429, 503, a bot check, anything else) is
   reported and never retried. A redirect is followed only on get.data.gov.lt itself, at most 3 times.

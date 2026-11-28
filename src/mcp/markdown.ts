@@ -40,6 +40,16 @@ export function labelledAll<K extends string>(
   return (Object.keys(labels) as K[]).map((key) => labelled(labels[key], values[key]))
 }
 
+/** Several results that share fields: the header, its rule, then a row per result. */
+export function table(header: readonly string[], rows: readonly (readonly Value[])[]): string {
+  const line = (cells: readonly string[]) => `| ${cells.map(cell).join(' | ')} |`
+  return [
+    line(header),
+    line(header.map(() => '---')),
+    ...rows.map((row) => line(row.map(written))),
+  ].join('\n')
+}
+
 /** The last line: who published it, its licence, and the day it was read. */
 export function sourceLine(source: Source, read: Date): string {
   return `_Source: ${oneLine(source.from)}, ${source.licence}, read ${dayOf(read)}._`
@@ -55,6 +65,11 @@ function dayOf(date: Date): string {
 function written(value: Value): string {
   if (value === null || value === '') return NONE
   return String(value)
+}
+
+/** A table cell: a pipe or a line break in it would end its row early. */
+function cell(text: string): string {
+  return oneLine(text).replaceAll('|', '\\|')
 }
 
 /** text on one line: a newline would end its line early. */

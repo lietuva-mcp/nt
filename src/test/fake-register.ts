@@ -12,6 +12,9 @@ const BY_ID = ['ntr/ntr_pastatai/NtrPastatas', 'ntr/ntr_zemes_sklypai/NtrZemesSk
 
 const NONE = '{"_data":[]}'
 
+/** The finds saved from the API, by the query each answers (model?filter, decoded), to the file holding its answer. */
+const FINDS: Record<string, string> = JSON.parse(fixture('finds/index.json') ?? '{}')
+
 /** A fixture's text as saved, so an id past what a double holds keeps every digit. */
 function fixture(path: string): string | null {
   try {
@@ -32,6 +35,8 @@ export class FakeRegister {
   readonly arrived: number[] = []
   /** Rows planted in place of the saved ones, by model/id. */
   readonly planted = new Map<string, string>()
+  /** Finds' answers planted in place of the saved ones, by model?filter. */
+  readonly plantedFinds = new Map<string, string>()
   /** The status every request is answered with instead of rows, when not 0. */
   refusing = 0
   /** How many requests in a row are answered fault before rows are, as the real API does now and then. */
@@ -143,9 +148,22 @@ export class FakeRegister {
       else json(response, saved)
       return
     }
-    const id = /^id=(\d+)&/.exec(query)?.[1] ?? ''
+    const id = /^id=(\d+)&/.exec(query)?.[1]
+    if (id === undefined) {
+      this.find(response, `${model}?${query}`)
+      return
+    }
     const key = `${model}/${id}`
     json(response, this.planted.get(key) ?? fixture(`${key}.json`) ?? NONE)
+  }
+
+  /** A find's saved answer; one never saved is a 404, so a test sending other filters than were saved fails. */
+  private find(response: ServerResponse, query: string): void {
+    const saved = FINDS[query]
+    const body =
+      this.plantedFinds.get(query) ?? (saved === undefined ? null : fixture(`finds/${saved}.json`))
+    if (body === null) html(response, '', 404)
+    else json(response, body)
   }
 }
 

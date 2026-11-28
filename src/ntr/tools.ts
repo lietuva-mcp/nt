@@ -6,11 +6,11 @@ import { BUILDING, type Kind, LAND_PLOT } from '#ntr/kind'
 import type { Register } from '#ntr/register'
 
 /** What neither tool can be asked by, said in both descriptions so an agent does not ask a person for them. */
-const NOT_IN_THE_DATA =
+export const NOT_IN_THE_DATA =
   'The open data does not publish unique numbers (unikalus Nr., such as 4400-1234-5678), addresses or owners, so ' +
   'none can be looked up by any of them.'
 
-function readOnly(title: string): ToolAnnotations {
+export function readOnly(title: string): ToolAnnotations {
   return {
     title,
     readOnlyHint: true,

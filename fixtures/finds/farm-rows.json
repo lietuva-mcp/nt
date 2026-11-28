@@ -1,0 +1,144 @@
+{
+  "_data": [
+    {
+      "id": 34840309324,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 2.14,
+      "naudmenu_pl": 2.12,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 49
+    },
+    {
+      "id": 3484029369582,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 4.09,
+      "naudmenu_pl": 4.09,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 43
+    },
+    {
+      "id": 6474367633981,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 2.727,
+      "naudmenu_pl": 2.493,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.032,
+      "nasumo_balas": 39
+    },
+    {
+      "id": 34840177612112,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 3.12,
+      "naudmenu_pl": 3.0,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 43
+    },
+    {
+      "id": 34840244582733,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 2.09,
+      "naudmenu_pl": 1.99,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 43
+    },
+    {
+      "id": 34840300394508,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 4.247,
+      "naudmenu_pl": 1.409,
+      "misko_pl": 0.028,
+      "uzstatytas_pl": 0.127,
+      "nasumo_balas": 33
+    },
+    {
+      "id": 65080703363671,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 3.41,
+      "naudmenu_pl": 3.38,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 35
+    },
+    {
+      "id": 81272438794009,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 2.24,
+      "naudmenu_pl": 2.24,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 27
+    },
+    {
+      "id": 348401552892358,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 2.19,
+      "naudmenu_pl": 1.99,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.2,
+      "nasumo_balas": 37
+    },
+    {
+      "id": 348401552894596,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "sklypo_pl": 3.6,
+      "naudmenu_pl": 3.6,
+      "misko_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "nasumo_balas": 35
+    }
+  ]
+}

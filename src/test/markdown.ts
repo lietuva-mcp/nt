@@ -40,3 +40,26 @@ export function sourceIn(text: string): string {
 export function assertNotJson(text: string): void {
   assert.throws(() => JSON.parse(text), SyntaxError, `answered JSON: ${text}`)
 }
+
+/** A Markdown answer's table rows, each as its cells, without the header and its rule. */
+export function tableRows(text: string): string[][] {
+  return text
+    .split('\n')
+    .filter((line) => line.startsWith('| '))
+    .slice(2)
+    .map((line) =>
+      line
+        .slice(2, -2)
+        .split(/(?<!\\) \| /)
+        .map((cell) => cell.trim()),
+    )
+}
+
+/** A Markdown answer's table header, its cells. */
+export function tableHeader(text: string): string[] {
+  const line = text.split('\n').find((row) => row.startsWith('| ')) ?? ''
+  return line
+    .slice(2, -2)
+    .split(' | ')
+    .map((cell) => cell.trim())
+}

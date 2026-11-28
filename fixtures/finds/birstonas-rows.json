@@ -1,0 +1,154 @@
+{
+  "_data": [
+    {
+      "id": 65259851330026,
+      "obje_tipas": {
+        "_id": "5f9b1ddb-1582-49d2-bef4-80f809f02e7f"
+      },
+      "pask_tipas": {
+        "_id": "b32d1f19-74bc-4b51-bb2e-b783203682fe"
+      },
+      "stat_pabaigos_metai": 2008,
+      "pastato_energ_naud_klase": 4,
+      "aukstu_skaicius": 2,
+      "atr_uzstatytas_plotas": 103.0,
+      "bendras_plotas": 226.5,
+      "naudingas_plotas": 142.94
+    },
+    {
+      "id": 74127100153976,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 1954,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 49.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 74414667592688,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 1980,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 27.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 75018514374441,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 1947,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 49.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 75720200365283,
+      "obje_tipas": {
+        "_id": "5f9b1ddb-1582-49d2-bef4-80f809f02e7f"
+      },
+      "pask_tipas": {
+        "_id": "c61049a7-0947-4553-b329-92dddf7375e4"
+      },
+      "stat_pabaigos_metai": 1984,
+      "pastato_energ_naud_klase": 6,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 286.0,
+      "bendras_plotas": 348.63,
+      "naudingas_plotas": 313.25
+    },
+    {
+      "id": 647248088096882,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 2024,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 75.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 647361655286562,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 2022,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 89.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 649102316484335,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 2014,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 21.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 649436599039281,
+      "obje_tipas": {
+        "_id": "8d1a38c3-d51f-4521-9b7b-808fa345df77"
+      },
+      "pask_tipas": {
+        "_id": "71193309-4e0b-4acf-8ef1-35f34eddbb3f"
+      },
+      "stat_pabaigos_metai": 1974,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 543.0,
+      "bendras_plotas": 507.91,
+      "naudingas_plotas": null
+    },
+    {
+      "id": 649945313364058,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "stat_pabaigos_metai": 2010,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "atr_uzstatytas_plotas": 40.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null
+    }
+  ]
+}

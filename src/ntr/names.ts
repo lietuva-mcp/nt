@@ -9,11 +9,17 @@ import type { Query, Spinta } from '#site/spinta'
 export type Names = {
   /** An attribute's code, then its value's code, to the value's name: walls (2), 19, "Blokeliai". */
   values: Map<number, Map<number, string>>
-  types: Map<string, string>
-  purposes: Map<string, string>
-  municipalities: Map<string, string>
-  elderships: Map<string, string>
+  types: Map<string, Named>
+  purposes: Map<string, Named>
+  municipalities: Map<string, Named>
+  elderships: Map<string, Named>
 }
+
+/**
+ * A classifier's row by its name, with what a find narrows it by: a type's or purpose's code, which says whose it is
+ * (a building's purposes run 100 to 299, a plot's 600 to 998), and an eldership's municipality.
+ */
+export type Named = { name: string; code: number | null; within: string | null }
 
 /** Well past each classifier's rows (880 attribute values, 584 elderships on 2026-11-28). */
 const ALL = 'limit(10000)'
@@ -28,11 +34,11 @@ const VALUES: Query = {
 }
 const TYPES: Query = {
   model: 'ntr/ntr_objektai/NtrObjektoTipas',
-  filter: `select(_id,obje_pav)&${ALL}`,
+  filter: `select(_id,obje_tipas,obje_pav)&${ALL}`,
 }
 const PURPOSES: Query = {
   model: 'ntr/ntr_paskirtys/NtrPaskirtiesTipas',
-  filter: `select(_id,pask_pav_i)&${ALL}`,
+  filter: `select(_id,pask_tipas,pask_pav_i)&${ALL}`,
 }
 const MUNICIPALITIES: Query = {
   model: 'ar/savivaldybe/Savivaldybe',
@@ -40,7 +46,7 @@ const MUNICIPALITIES: Query = {
 }
 const ELDERSHIPS: Query = {
   model: 'ar/seniunija/Seniunija',
-  filter: `select(_id,pavadinimas,tipo_santrumpa)&${ALL}`,
+  filter: `select(_id,pavadinimas,tipo_santrumpa,savivaldybe)&${ALL}`,
 }
 
 /** A signal nobody aborts: the shared read's, so it outlives any one caller. */
@@ -70,8 +76,8 @@ export class Classifiers {
       const [attributes, values, types, purposes, municipalities, elderships] = await Promise.all([
         api.rows(ATTRIBUTES, (row) => [required(row._id), codeOf(row.atri_kodas)] as const, NEVER),
         api.rows(VALUES, valueRow, NEVER),
-        api.rows(TYPES, (row) => named(row, row.obje_pav), NEVER),
-        api.rows(PURPOSES, (row) => named(row, row.pask_pav_i), NEVER),
+        api.rows(TYPES, (row) => coded(row, row.obje_pav, row.obje_tipas), NEVER),
+        api.rows(PURPOSES, (row) => coded(row, row.pask_pav_i, row.pask_tipas), NEVER),
         api.rows(MUNICIPALITIES, place, NEVER),
         api.rows(ELDERSHIPS, place, NEVER),
       ])
@@ -115,13 +121,14 @@ function byAttribute(
   return named
 }
 
-function named(row: Fields, name: unknown): readonly [string, string] {
-  return [required(row._id), tidy(required(name))]
+function coded(row: Fields, name: unknown, code: unknown): readonly [string, Named] {
+  return [required(row._id), { name: tidy(required(name)), code: codeOf(code), within: null }]
 }
 
 /** A municipality or eldership as an address writes it, "Vilniaus miesto sav.", in the genitive it is kept in. */
-function place(row: Fields): readonly [string, string] {
-  return [required(row._id), joined(required(row.pavadinimas), text(row.tipo_santrumpa)) ?? '']
+function place(row: Fields): readonly [string, Named] {
+  const name = joined(required(row.pavadinimas), text(row.tipo_santrumpa)) ?? ''
+  return [required(row._id), { name, code: null, within: refOf(row.savivaldybe) }]
 }
 
 /** What promise settles to, or signal's reason once it aborts first. */
