@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { afterEach, test } from 'node:test'
+import { setTimeout as sleep } from 'node:timers/promises'
 import { configFrom } from '#config'
 import { serverFor } from '#serve'
 import { PACE_MS } from '#site/pacer'
@@ -93,6 +94,11 @@ test('an answer past the size limit is an error saying so', async () => {
 
 test('a redirect on the origin is followed, in its own turn', async () => {
   const { client, register } = await world(PACE_MS)
+  // A first request warms the client's connection, so the gap measured is the pace's alone (CI saw 242 ms cold).
+  await client.call('nt_building', { id: '12345' })
+  await sleep(PACE_MS)
+  register.arrived.length = 0
+  register.seen.length = 0
   register.redirecting = ROW
   register.redirects = 1
   const answer = await client.call('nt_building', HOUSE)
