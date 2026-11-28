@@ -62,9 +62,9 @@ export function unlessEmpty<T extends Record<string, unknown>>(group: T): T | nu
   return Object.values(group).some((value) => value !== null) ? group : null
 }
 
-/** A municipality or eldership by its name; null where the row names none or one the address register has not. */
-export function placeOf(id: string | null, places: Map<string, string>): string | null {
-  return id === null ? null : (places.get(id) ?? null)
+/** A reference by its classifier's name; null where the row names none, or one the classifier does not hold. */
+export function nameOf(id: string | null, names: Map<string, { name: string }>): string | null {
+  return id === null ? null : (names.get(id)?.name ?? null)
 }
 
 /** spec's every entry read by read, under its own name. */

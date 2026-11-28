@@ -1,5 +1,5 @@
 import { UnreadableError } from '#errors/unreadable-error'
-import { each, type Fields, numberOf, placeOf, refOf, required } from '#ntr/fields'
+import { each, type Fields, nameOf, numberOf, refOf, required } from '#ntr/fields'
 import type { Names } from '#ntr/names'
 
 /** A land plot as its row in the register's open data describes it, its areas in hectares. */
@@ -53,9 +53,9 @@ export function landPlotFrom(row: Fields, names: Names): LandPlot {
   const score = numberOf(row.nasumo_balas)
   return {
     id: required(row.id),
-    purpose: names.purposes.get(purpose) ?? null,
-    municipality: placeOf(required(refOf(row.savivaldybe)), names.municipalities),
-    eldership: placeOf(refOf(row.seniunija), names.elderships),
+    purpose: nameOf(purpose, names.purposes),
+    municipality: nameOf(required(refOf(row.savivaldybe)), names.municipalities),
+    eldership: nameOf(refOf(row.seniunija), names.elderships),
     area_ha: area,
     land_use_ha: {
       farming_land: each(FARMING_LAND, (field) => numberOf(row[field])),

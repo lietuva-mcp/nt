@@ -1,34 +1,812 @@
 {
   "_data": [
     {
+      "_id": "867b41fa-8c13-4ece-a1e1-6c5aee91c17b",
+      "pavadinimas": "Birštono",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "af80b172-67ea-4158-a947-1c43e20a13ab"
+      }
+    },
+    {
+      "_id": "57de364b-a192-41b4-a105-ea7d854d4341",
+      "pavadinimas": "Antakalnio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "1f3b7a9b-03a9-4a81-bd97-16e47197fbea",
+      "pavadinimas": "Fabijoniškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "af676cb0-1674-4b80-b79c-0a07497e8c08",
+      "pavadinimas": "Justiniškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "f58525f7-adea-4608-8ae2-16ec28ce9a74",
+      "pavadinimas": "Karoliniškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "075bafe7-e80a-47eb-a0f2-e705e43b3ec2",
+      "pavadinimas": "Lazdynų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "5fb6d9ea-3e58-4379-ae55-b9109ab82667",
+      "pavadinimas": "Naujamiesčio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "bb552f2e-683d-43d9-a2ff-0dcd92326083",
+      "pavadinimas": "Naujininkų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "24ddb7a5-ef29-457e-95e5-422446be6c25",
+      "pavadinimas": "Naujosios Vilnios",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "e0913132-c560-414e-bf0d-ded7eecc7096",
+      "pavadinimas": "Panerių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "75020b1a-3613-450d-9a1c-7ce22eea8cc4",
+      "pavadinimas": "Pašilaičių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "ffb162e1-7116-4979-a187-0ae9dcaffdb9",
+      "pavadinimas": "Pilaitės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "dfab7cbe-df37-4ec8-8a0f-bf6881d50839",
+      "pavadinimas": "Rasų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "7ab05d3c-2f1d-4b89-b5fe-0e328fa4bd37",
+      "pavadinimas": "Verkių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "c4af3f03-50b3-44f6-b581-c26828368c8f",
+      "pavadinimas": "Senamiesčio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "d8d98375-66e5-4039-a219-19ba4ae6db51",
+      "pavadinimas": "Šeškinės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "1451f140-33a2-4cfb-9292-a8b05363d587",
+      "pavadinimas": "Šnipiškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "ffa445f6-cfb0-4a2d-bc46-a38d5053b97b",
+      "pavadinimas": "Vilkpėdės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
       "_id": "6cfe2a79-a16b-4d70-8c62-7cc15c5ed8bc",
       "pavadinimas": "Viršuliškių",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "b27e6065-6df6-469f-adfb-08ef436fb299",
+      "pavadinimas": "Žirmūnų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "f734ed24-4380-4c97-825e-2afa93fccbe8",
+      "pavadinimas": "Žvėryno",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "c5f7249e-3c75-43da-b8bb-ac1b345c1358",
+      "pavadinimas": "Grigiškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0"
+      }
+    },
+    {
+      "_id": "98afc4db-89f8-4780-b86f-75607db38521",
+      "pavadinimas": "Degučių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "ce2d0395-d73e-4092-8a3c-1880c043aff0",
+      "pavadinimas": "Mokolų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "75e9ff18-d606-4f00-8769-2d5f08dbc870",
+      "pavadinimas": "Narto",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "a2f5eeb4-1f2c-4e6b-ae34-9541470ce257",
+      "pavadinimas": "Gudelių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "e7720826-5f16-4c2f-87b3-c09bd7a194ca",
+      "pavadinimas": "Igliaukos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "b43bfb24-c3f9-4507-afa5-f4eeb7e3e64f",
+      "pavadinimas": "Liudvinavo",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "1d73e517-0325-4101-9902-85feea69b74d",
+      "pavadinimas": "Marijampolės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "6288ceb3-0358-4d79-9c4c-902b7c3cf075",
+      "pavadinimas": "Sasnavos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "18750a90-887d-44dc-9441-c94f6dd3dd89",
+      "pavadinimas": "Šunskų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "7e6d2909-3e30-4673-8c01-e8336d7536a3",
+      "pavadinimas": "Alytaus",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "050f20e5-33d5-47c2-98cf-0823e07bcd53",
+      "pavadinimas": "Alovės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "e4bec426-6d37-4c36-ad0a-4102c655307b",
+      "pavadinimas": "Butrimonių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "331ceee3-ad77-4d05-b9b7-feb3797f0e98",
+      "pavadinimas": "Daugų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "0127a223-2f2e-41be-9e02-d2303ef535da",
+      "pavadinimas": "Krokialaukio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "1a0e3508-ae0d-4766-9453-b8f306084902",
+      "pavadinimas": "Miroslavo",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "f5716a3a-b8b7-48b7-ab8e-78de4d5c1f8a",
+      "pavadinimas": "Nemunaičio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "40d21d99-29a1-4249-a0ac-32a3d145b539",
+      "pavadinimas": "Pivašiūnų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "da90f12a-5746-4260-8bc8-62a478672775",
+      "pavadinimas": "Punios",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
     },
     {
       "_id": "2ff41606-a62b-4ec3-bb25-f8aaa3a3aa20",
       "pavadinimas": "Raitininkų",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
+    },
+    {
+      "_id": "fed2418e-592c-435a-8bb9-314d2d57e7c3",
+      "pavadinimas": "Simno",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      }
     },
     {
       "_id": "b2fe82c4-6609-4da0-8c56-fe08f8924eda",
       "pavadinimas": "Biržų miesto",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "a87f3cb5-aec0-4caf-84c0-385e11c94f03",
+      "pavadinimas": "Širvėnos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "4404c524-2081-4f90-82c9-ea59028c9bdf",
+      "pavadinimas": "Vabalninko",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "92641944-780a-4b61-870e-2895dadcf66e",
+      "pavadinimas": "Nemunėlio Radviliškio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "c7e55ae4-997c-4ee0-aa80-c16c10b32e90",
+      "pavadinimas": "Pabiržės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "fb058e7c-a14c-46b4-9e0a-0dacdd07558f",
+      "pavadinimas": "Pačeriaukštės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "5bf91ade-97c2-43f6-bfb6-55bc3ef72aa3",
+      "pavadinimas": "Papilio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "7d6f282e-c961-4edf-9417-ecd6db534a69",
+      "pavadinimas": "Parovėjos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1553d849-aca8-443b-8058-466ee43fdee4"
+      }
+    },
+    {
+      "_id": "ad6978a3-925e-4f9e-a02f-49fdf5dcf618",
+      "pavadinimas": "Žaslių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "e39fbc58-476d-4af9-8a5d-2a17fe6d7881",
+      "pavadinimas": "Žiežmarių apylinkės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "55f9d452-62f3-4ae3-9bf4-d404b64fd9fb",
+      "pavadinimas": "Žiežmarių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "7ee4f3a9-0487-4fe4-ada2-167818d9f55f",
+      "pavadinimas": "Kaišiadorių miesto",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "dace081e-93b6-405f-89db-7aa49f6f49bf",
+      "pavadinimas": "Kaišiadorių apylinkės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "2bd87f56-fa71-4682-a7c1-7bee32103f27",
+      "pavadinimas": "Kietaviškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "3f505039-58f1-45f7-88f5-387c39de5401",
+      "pavadinimas": "Kruonio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "e650d984-c4fb-4807-9d2a-0e4aa5d9d6c3",
+      "pavadinimas": "Nemaitonių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "4b629422-e527-42af-a375-aba37eee7af2",
+      "pavadinimas": "Palomenės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "01aeda51-f013-44fa-ae2f-47acc3db0cba",
+      "pavadinimas": "Paparčių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
     },
     {
       "_id": "ce887694-cf71-4cef-a920-5bc71237b601",
       "pavadinimas": "Rumšiškių",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "dfd43291-d5dc-45fa-83a0-03676fbd1f31",
+      "pavadinimas": "Pravieniškių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      }
+    },
+    {
+      "_id": "fd79615b-b759-4355-856b-e2a4c1bc97e5",
+      "pavadinimas": "Alšėnų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "b995f48b-7b7d-419e-9ddf-ecf90994c8e1",
+      "pavadinimas": "Babtų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "5a4a5109-7577-411a-8f38-927e1ad59e59",
+      "pavadinimas": "Ežerėlio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "198e9e7a-e805-456f-9543-6b62d1e0abb8",
+      "pavadinimas": "Batniavos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "874e2ec7-fa70-4cd2-84b5-eb655c889c64",
+      "pavadinimas": "Vandžiogalos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "136b6ee4-395e-44f5-8a9c-e16cf135d50a",
+      "pavadinimas": "Vilkijos apylinkių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "02ea4686-5d00-432b-bf75-128b2cd22bea",
+      "pavadinimas": "Vilkijos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "88f362fa-5763-4288-a2ff-5156f6ca197a",
+      "pavadinimas": "Garliavos apylinkių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "3d533891-ed94-42ff-ad60-52ce2e9c8934",
+      "pavadinimas": "Garliavos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "6c4528c7-9eea-4fc7-bf25-24f0230117e4",
+      "pavadinimas": "Domeikavos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "e58e4acb-cc59-47c3-bf88-253cae35c4d7",
+      "pavadinimas": "Zapyškio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "15efbbf6-fde4-44a1-b666-904f6b4ecba9",
+      "pavadinimas": "Karmėlavos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "5a343e5e-33b0-4dd5-86a8-09237ae729d5",
+      "pavadinimas": "Kačerginės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "4e94df51-4bbd-47e7-b0d0-06d26226c2ea",
+      "pavadinimas": "Kulautuvos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "0c72994b-b432-4b08-97c6-0bc2b199e244",
+      "pavadinimas": "Linksmakalnio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
     },
     {
       "_id": "eb1db622-2a83-42d1-bcc9-cae9d9bc909e",
       "pavadinimas": "Ringaudų",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "68c3a6fd-9f72-4b00-b52a-f2cf2acd3f56",
+      "pavadinimas": "Neveronių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "105282f4-b38f-40d6-bebe-a39a55ef70b0",
+      "pavadinimas": "Lapių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "06cc8cdc-6cf8-450b-8fdf-04ad536d89df",
+      "pavadinimas": "Raudondvario",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "7a1ca1a5-ba6e-4ca0-a1a9-f18857cade0f",
+      "pavadinimas": "Rokų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "ac3d7a91-8c5c-47b5-b8e5-e379a066b808",
+      "pavadinimas": "Samylų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "c2e5bfd6-82a5-46fc-9972-2557d83650c4",
+      "pavadinimas": "Taurakiemio",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "d9721ac1-6c81-48f5-a806-ad653308f335",
+      "pavadinimas": "Užliedžių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "6ca4ce1e-216d-449d-a772-8858c11a00bf",
+      "pavadinimas": "Čekiškės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "9aad2ddd-0c56-43e8-b59c-81f5288759c1",
+      "pavadinimas": "Akademijos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c"
+      }
+    },
+    {
+      "_id": "86c7c4c7-7450-45e3-b002-e42ece2f06a8",
+      "pavadinimas": "Kuršėnų miesto",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "926d0a71-9981-427e-85e9-e51b40a43395",
+      "pavadinimas": "Bubių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "32090a83-6c14-46bd-bf30-2224b48407bd",
+      "pavadinimas": "Ginkūnų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "e9b7d6d9-7fc1-4992-9cb6-7539102791ca",
+      "pavadinimas": "Gruzdžių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "1f23ccfc-f1c5-48db-809c-71f82c1c7871",
+      "pavadinimas": "Kairių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "bbfc93bf-a7d4-4065-ab05-7084499c1de3",
+      "pavadinimas": "Kužių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "ebd137ba-e791-4c40-bfad-cc77079092c4",
+      "pavadinimas": "Kuršėnų kaimiškoji",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "c45c885f-509d-4943-b7e0-9c4b6f5702bc",
+      "pavadinimas": "Meškuičių",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
     },
     {
       "_id": "1ae1fd8f-e35c-4086-a1f9-e63d72410e77",
       "pavadinimas": "Raudėnų",
-      "tipo_santrumpa": "sen."
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "b0c9dda9-a517-4a1c-9d96-a69401634dfd",
+      "pavadinimas": "Šakynos",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "ebd501b3-3781-41cd-9ee3-9e784f1cb383",
+      "pavadinimas": "Šiaulių kaimiškoji",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd"
+      }
+    },
+    {
+      "_id": "b6961f58-eb82-48e1-8d19-f5dba687865c",
+      "pavadinimas": "Marijampolės miesto",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "f485ee9c-4045-42df-b502-7440170c0d44",
+      "pavadinimas": "Mokolų",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
+    },
+    {
+      "_id": "dbe56264-916c-435b-8ae7-c8341b7a46e3",
+      "pavadinimas": "Patašinės",
+      "tipo_santrumpa": "sen.",
+      "savivaldybe": {
+        "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77"
+      }
     }
   ]
 }

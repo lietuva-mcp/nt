@@ -1,8 +1,68 @@
 {
   "_data": [
     {
+      "_id": "567ac089-03e1-4f0d-ac6c-debc4cd5476b",
+      "pavadinimas": "Alytaus miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "af80b172-67ea-4158-a947-1c43e20a13ab",
+      "pavadinimas": "Birštono",
+      "tipo_santrumpa": "sav."
+    },
+    {
       "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0",
       "pavadinimas": "Vilniaus miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "d21d6246-f5cb-4c16-a8b7-004398571fa8",
+      "pavadinimas": "Druskininkų",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "c456a2eb-c412-4cdc-b58c-4379d828bd77",
+      "pavadinimas": "Marijampolės",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "0865f5a7-649f-4938-9261-a86ddc9be963",
+      "pavadinimas": "Kauno miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "b61ed6a7-2ad0-4b50-99cf-cc26fc18dc49",
+      "pavadinimas": "Klaipėdos miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "42597a06-337c-428f-a56d-c4a6cc05ef29",
+      "pavadinimas": "Neringos",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "0ae467f4-f62a-45b5-8c6e-e17bd1f0a1a1",
+      "pavadinimas": "Palangos miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "727fd4a7-0a8c-44bf-8539-60c3e9b8ea48",
+      "pavadinimas": "Panevėžio miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "59e2c446-454a-4e9d-a296-891c1c5e3fa4",
+      "pavadinimas": "Šiaulių miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "97f60e4f-4c8c-4a5a-84d2-a56232037d9b",
+      "pavadinimas": "Visagino",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "6f8a3f14-9ac9-4821-b611-0eef4bd8e809",
+      "pavadinimas": "Akmenės rajono",
       "tipo_santrumpa": "sav."
     },
     {
@@ -11,8 +71,58 @@
       "tipo_santrumpa": "sav."
     },
     {
+      "_id": "01a50cb2-4195-491c-85ff-449e3a242e5d",
+      "pavadinimas": "Anykščių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
       "_id": "1553d849-aca8-443b-8058-466ee43fdee4",
       "pavadinimas": "Biržų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "15076fd1-b1e7-4e8a-8fc3-16e82f75cf2c",
+      "pavadinimas": "Varėnos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "8fa4fbc0-50d7-4550-9fb1-ea6a1ccf0db7",
+      "pavadinimas": "Vilkaviškio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "2ac95c25-faf0-4db7-aa1a-839b05509cb5",
+      "pavadinimas": "Vilniaus rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "2cb990df-8136-4b4e-a301-291b2e45fffe",
+      "pavadinimas": "Elektrėnų",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "bcb0fcec-4710-423b-9d9b-796a628c47a1",
+      "pavadinimas": "Zarasų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "75239e1a-ab25-4828-9e17-1a0960d89d23",
+      "pavadinimas": "Ignalinos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "29b65ee4-2d70-4da4-bbc7-5633a7c9cf02",
+      "pavadinimas": "Jonavos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "6a21fc70-a74a-483e-9071-0dd6647fa4f7",
+      "pavadinimas": "Joniškio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "62b73714-b4bc-457b-b5c0-1c6935baa3c1",
+      "pavadinimas": "Kalvarijos",
       "tipo_santrumpa": "sav."
     },
     {
@@ -26,8 +136,168 @@
       "tipo_santrumpa": "sav."
     },
     {
+      "_id": "845881b4-7131-40c8-9ceb-24f4bf60a7ed",
+      "pavadinimas": "Kėdainių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "9c95476b-7410-4c71-b9de-92d759693d7b",
+      "pavadinimas": "Kelmės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "a6b1a1a4-eff7-47ce-ade7-06ceeb340235",
+      "pavadinimas": "Klaipėdos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "d47a3ad4-1664-47c9-a21a-0a97d7c265d6",
+      "pavadinimas": "Kretingos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "2964dad6-bacb-483c-bba6-74a5d4a52f22",
+      "pavadinimas": "Kupiškio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "20030804-0104-49ad-8ea5-706595308913",
+      "pavadinimas": "Kazlų Rūdos",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "2b7fe3a9-801e-4bff-8692-c85b911d58d5",
+      "pavadinimas": "Lazdijų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "46d47293-06f6-4c7a-80ff-48d46bcaa88a",
+      "pavadinimas": "Mažeikių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "bf48ef3f-38ed-4154-ac7c-1d3dd01cb067",
+      "pavadinimas": "Molėtų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "739bd482-7de4-42a1-b6f8-c2e5a1a10008",
+      "pavadinimas": "Pagėgių",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "5d56fb19-9b04-48c2-915d-5415755f9e03",
+      "pavadinimas": "Pakruojo rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "12296234-158f-451a-ab61-6059ea1d2454",
+      "pavadinimas": "Panevėžio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "825eafd1-f428-4786-a4bd-e4f473c5f195",
+      "pavadinimas": "Pasvalio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "ecc1e45e-d620-4a61-9ba4-ccac08910c0d",
+      "pavadinimas": "Plungės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "49c7677a-04e0-484a-8e10-4a3d7c9fd335",
+      "pavadinimas": "Prienų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "fbf59bed-0154-4b3b-92c9-168387bd3b4a",
+      "pavadinimas": "Radviliškio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "0be8a67b-cea9-4149-a932-4afc69c3970c",
+      "pavadinimas": "Raseinių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "8a89dd06-0e47-4a44-852d-edd3595ec3fb",
+      "pavadinimas": "Rokiškio rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "59d00f2c-a880-4057-904c-4f939ac454b5",
+      "pavadinimas": "Rietavo",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "201c08c9-c692-4ee5-aac9-c8bf4a7680f3",
+      "pavadinimas": "Skuodo rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "a6f6c1e3-a927-4307-80c5-86beec6ff05b",
+      "pavadinimas": "Tauragės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "c18704d1-add5-41e6-985b-9c8221f51ced",
+      "pavadinimas": "Telšių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "c552b171-fe81-41cd-b3f9-498849187b26",
+      "pavadinimas": "Trakų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "f754c62f-a3b4-4f88-b4d4-16a4e3189c74",
+      "pavadinimas": "Ukmergės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "d1490bd1-e8df-40e3-bb1e-5a1fdba51c2c",
+      "pavadinimas": "Utenos rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "34f0ebb0-0f38-41f0-b50e-0793160de26c",
+      "pavadinimas": "Šakių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "23ae5c9c-3e9c-481b-bc7f-38399c991584",
+      "pavadinimas": "Šalčininkų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "0ac60125-a23c-41b2-bbd9-81ce2a770209",
+      "pavadinimas": "Švenčionių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "efc82e43-f36c-4c76-9bd9-9db42da7fdae",
+      "pavadinimas": "Šilalės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "39a87dd2-906c-4a60-ba67-ab1c078a5a6d",
+      "pavadinimas": "Šilutės rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "0d81e78f-d569-4651-bb21-46455a037b5b",
+      "pavadinimas": "Širvintų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
       "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd",
       "pavadinimas": "Šiaulių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "7865565f-4bf0-41cf-937c-2d079475020c",
+      "pavadinimas": "Jurbarko rajono",
       "tipo_santrumpa": "sav."
     }
   ]

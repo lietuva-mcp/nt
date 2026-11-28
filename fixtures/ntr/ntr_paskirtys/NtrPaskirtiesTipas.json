@@ -2,31 +2,458 @@
   "_data": [
     {
       "_id": "b32d1f19-74bc-4b51-bb2e-b783203682fe",
+      "pask_tipas": 110,
       "pask_pav_i": "Vienbučių"
     },
     {
+      "_id": "ef93bd8d-62f1-471f-ba70-6bef1c854c1d",
+      "pask_tipas": 120,
+      "pask_pav_i": "Dvibučių"
+    },
+    {
       "_id": "c61049a7-0947-4553-b329-92dddf7375e4",
+      "pask_tipas": 140,
       "pask_pav_i": "Daugiabučių"
     },
     {
+      "_id": "4579b5cb-9482-4c66-8c97-fb01db2d0ba3",
+      "pask_tipas": 150,
+      "pask_pav_i": "Įvairių socialinių grupių"
+    },
+    {
       "_id": "ebe30b23-2802-4027-b582-9165bf02594b",
+      "pask_tipas": 160,
       "pask_pav_i": "Gyvenamųjų (butų)"
     },
     {
+      "_id": "f2e709a2-0ee5-4a62-8e68-1f144305867c",
+      "pask_tipas": 170,
+      "pask_pav_i": "Gyvenamoji (gyvenamųjų patalpų)"
+    },
+    {
+      "_id": "7b5b3955-f088-4b0a-8a07-de2b47b82c8e",
+      "pask_tipas": 202,
+      "pask_pav_i": "Viešbučių"
+    },
+    {
+      "_id": "14eafdf9-b8a2-4753-9e02-5bc1fdc34612",
+      "pask_tipas": 210,
+      "pask_pav_i": "Administracinių"
+    },
+    {
+      "_id": "0e21e6c0-d9d7-4bee-a76b-f551583979bb",
+      "pask_tipas": 212,
+      "pask_pav_i": "Prekybos"
+    },
+    {
+      "_id": "45033560-1201-4c30-869f-6514115a2f0e",
+      "pask_tipas": 214,
+      "pask_pav_i": "Paslaugų"
+    },
+    {
+      "_id": "1a0072ce-a111-4bf0-af2a-93ac6c33c84b",
+      "pask_tipas": 216,
+      "pask_pav_i": "Maitinimo"
+    },
+    {
+      "_id": "0c0a8577-25b7-4657-b293-456e3045e186",
+      "pask_tipas": 218,
+      "pask_pav_i": "Transporto"
+    },
+    {
+      "_id": "fb6077f9-f5cd-426a-8a79-13368eed5f46",
+      "pask_tipas": 220,
+      "pask_pav_i": "Garažų"
+    },
+    {
+      "_id": "71193309-4e0b-4acf-8ef1-35f34eddbb3f",
+      "pask_tipas": 222,
+      "pask_pav_i": "Gamybos, pramonės"
+    },
+    {
+      "_id": "8451722e-0047-4aaf-bb52-7a99cc7995bc",
+      "pask_tipas": 224,
+      "pask_pav_i": "Sandėliavimo"
+    },
+    {
+      "_id": "3f4ea3be-ddb3-42c3-8170-4c5e10f2f274",
+      "pask_tipas": 225,
+      "pask_pav_i": "Kultūros"
+    },
+    {
+      "_id": "79972e4b-e05d-4e89-b1b2-7678170176ee",
+      "pask_tipas": 226,
+      "pask_pav_i": "Kultūros ir švietimo"
+    },
+    {
+      "_id": "bdf82521-170b-4e53-a3dd-4516119bb6c3",
+      "pask_tipas": 228,
+      "pask_pav_i": "Gydymo"
+    },
+    {
+      "_id": "cb744f3a-e58d-47da-9f11-1de9a8960816",
+      "pask_tipas": 230,
+      "pask_pav_i": "Viešojo poilsio"
+    },
+    {
+      "_id": "90a52db2-eea2-4a8b-8ce6-a674725ee48a",
+      "pask_tipas": 232,
+      "pask_pav_i": "Sporto"
+    },
+    {
+      "_id": "2021b42f-0baf-4bee-ad12-4e7071aa8e6f",
+      "pask_tipas": 234,
+      "pask_pav_i": "Religinių"
+    },
+    {
+      "_id": "b223da1c-3a9c-4cc9-93ce-1937d7bc3ebe",
+      "pask_tipas": 236,
+      "pask_pav_i": "Specialiųjų"
+    },
+    {
       "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080",
+      "pask_tipas": 240,
       "pask_pav_i": "Pagalbinio ūkio"
     },
     {
+      "_id": "3b0b9341-06f2-4bf9-9394-3ffb189fc834",
+      "pask_tipas": 262,
+      "pask_pav_i": "Žemės ūkio"
+    },
+    {
+      "_id": "f33ba8f5-97e4-4ee3-aa73-b9e3441bbd12",
+      "pask_tipas": 264,
+      "pask_pav_i": "Žemės ūkio produkcijai tvarkyti"
+    },
+    {
+      "_id": "779bb042-0ec0-4a0e-834c-283e3c6fdbc0",
+      "pask_tipas": 266,
+      "pask_pav_i": "Mėgėjų sodų"
+    },
+    {
+      "_id": "ae597dc7-03c0-4694-9b63-1820cdaa0f34",
+      "pask_tipas": 268,
+      "pask_pav_i": "Augalams auginti"
+    },
+    {
+      "_id": "55416fb5-0b31-4730-a7e5-152be030f9f0",
+      "pask_tipas": 270,
+      "pask_pav_i": "Kita (pagalbinio ūkio)"
+    },
+    {
+      "_id": "a90a3e68-dec7-4f71-899b-5f2c9858d0b7",
+      "pask_tipas": 290,
+      "pask_pav_i": "Negyvenamoji"
+    },
+    {
+      "_id": "aa25b3b3-a8ec-439d-a88a-1e51ccf8e3ed",
+      "pask_tipas": 291,
+      "pask_pav_i": "Bendro gyvenimo namų"
+    },
+    {
+      "_id": "1a59829f-515f-4ba7-85cb-dfe587d4770d",
+      "pask_tipas": 292,
+      "pask_pav_i": "Mokslo"
+    },
+    {
+      "_id": "426bb474-fb93-4594-b845-10d6d81637db",
+      "pask_tipas": 293,
+      "pask_pav_i": "Specialiųjų paslaugų"
+    },
+    {
+      "_id": "aa27660e-1a7e-48f9-b28b-ee19a72d97e3",
+      "pask_tipas": 294,
+      "pask_pav_i": "Gyvūnams auginti"
+    },
+    {
+      "_id": "401b8538-def5-4ef4-8333-b98bce2315ab",
+      "pask_tipas": 295,
+      "pask_pav_i": "Energetikos"
+    },
+    {
+      "_id": "886d2eb6-1b27-4c9d-9227-afb196c0b4a7",
+      "pask_tipas": 296,
+      "pask_pav_i": "Kitų pagalbinių"
+    },
+    {
+      "_id": "f80dd674-2f35-44b1-87d9-0a723eb381af",
+      "pask_tipas": 297,
+      "pask_pav_i": "Asmeninio poilsio"
+    },
+    {
+      "_id": "cf07259d-b3df-494f-9430-4adee6b2d63b",
+      "pask_tipas": 298,
+      "pask_pav_i": "Gamybos, pramonės"
+    },
+    {
+      "_id": "8079f570-dc59-4142-a404-a0a4badf9fb3",
+      "pask_tipas": 410,
+      "pask_pav_i": "Kelių"
+    },
+    {
+      "_id": "b8655acb-dd16-42fd-8c86-af1acf820b52",
+      "pask_tipas": 412,
+      "pask_pav_i": "Gatvių"
+    },
+    {
+      "_id": "41047a55-bcf7-4a02-a3e7-0b2492f17b6a",
+      "pask_tipas": 414,
+      "pask_pav_i": "Geležinkelių"
+    },
+    {
+      "_id": "4b50eed2-477d-412d-8f48-38265cd7f6b6",
+      "pask_tipas": 416,
+      "pask_pav_i": "Oro uostų"
+    },
+    {
+      "_id": "fce7a954-d2f6-4984-a8a0-f5bedef8bcbd",
+      "pask_tipas": 418,
+      "pask_pav_i": "Vandens uostų"
+    },
+    {
+      "_id": "77ddc6b9-8454-490f-b3b2-afaae96f0f6a",
+      "pask_tipas": 440,
+      "pask_pav_i": "Kitų transporto statinių"
+    },
+    {
+      "_id": "d4b3a97c-406c-40b3-a089-ef26fe683d1a",
+      "pask_tipas": 450,
+      "pask_pav_i": "Naftos tinklų"
+    },
+    {
+      "_id": "0a19217c-f9be-4aa0-a5f2-15a31363e7f2",
+      "pask_tipas": 452,
+      "pask_pav_i": "Dujų tinklų"
+    },
+    {
+      "_id": "3294cae1-4771-494a-883e-4fd8e9c74d3e",
+      "pask_tipas": 454,
+      "pask_pav_i": "Vandentiekio tinklų"
+    },
+    {
+      "_id": "42fb33fd-58c8-4fcd-8d50-bd953b43c317",
+      "pask_tipas": 456,
+      "pask_pav_i": "Nuotekų šalinimo tinklų"
+    },
+    {
+      "_id": "867f832a-b00f-4986-bec7-1e06923f1368",
+      "pask_tipas": 458,
+      "pask_pav_i": "Elektros tinklų"
+    },
+    {
+      "_id": "918bd918-1fc2-474c-86ee-f1e262f37a29",
+      "pask_tipas": 460,
+      "pask_pav_i": "Ryšių (telekomunikacijų) tinklų"
+    },
+    {
+      "_id": "90175a49-0795-409c-a843-6c388cdec79a",
+      "pask_tipas": 470,
+      "pask_pav_i": "Šilumos tinklų"
+    },
+    {
+      "_id": "2443237f-ab79-4eb9-8215-e1ed71c03b57",
+      "pask_tipas": 490,
+      "pask_pav_i": "Kitų inžinerinių tinklų statinių"
+    },
+    {
+      "_id": "9bbe4ec0-a923-45b0-99db-a5a21048304a",
+      "pask_tipas": 498,
+      "pask_pav_i": "Energijos iš atsinaujinančių išteklių gamybos"
+    },
+    {
+      "_id": "9f04eb35-3caa-4862-91de-5d4986ac61f6",
+      "pask_tipas": 510,
+      "pask_pav_i": "Sporto"
+    },
+    {
+      "_id": "a1f57b14-2379-4463-bcb7-a4f1f7ab0e4b",
+      "pask_tipas": 530,
+      "pask_pav_i": "Hidrotechninių"
+    },
+    {
+      "_id": "b147e487-6e33-41ce-9e42-6fee502ad2db",
+      "pask_tipas": 570,
+      "pask_pav_i": "Kiti inžineriniai statiniai (kiemo įrenginiai)"
+    },
+    {
+      "_id": "5fc8bda3-7630-4df5-aae4-76984dadc565",
+      "pask_tipas": 590,
+      "pask_pav_i": "Kitos paskirties"
+    },
+    {
+      "_id": "410b1976-65d2-457d-9b7d-0b66c08b7fd5",
+      "pask_tipas": 595,
+      "pask_pav_i": "Kiti inžineriniai statiniai (degalinių)"
+    },
+    {
       "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324",
+      "pask_tipas": 610,
+      "pask_pav_i": "Žemės ūkio"
+    },
+    {
+      "_id": "a3d7a1e0-c6e4-42a9-a438-2b6c6be58c29",
+      "pask_tipas": 611,
+      "pask_pav_i": "Žemės ūkio (sodų)"
+    },
+    {
+      "_id": "d1fff740-8a93-4830-91ce-e474a86e9c9b",
+      "pask_tipas": 612,
       "pask_pav_i": "Žemės ūkio"
     },
     {
       "_id": "25fcbf4f-9677-44f6-a68f-01e6e1decc59",
+      "pask_tipas": 710,
       "pask_pav_i": "Miškų ūkio"
     },
     {
-      "_id": "318a30f3-c9bd-40e3-94b3-dc08f0daaf54",
+      "_id": "5bf9eb5c-d5c6-4370-80c5-baf82c13564a",
+      "pask_tipas": 810,
+      "pask_pav_i": "Konservacinė"
+    },
+    {
+      "_id": "7571ad4d-c34f-4688-8fc6-43f77fd30312",
+      "pask_tipas": 820,
+      "pask_pav_i": "Vandens ūkio"
+    },
+    {
+      "_id": "c08d6573-8f0c-4e98-8da9-fc764719abfc",
+      "pask_tipas": 910,
+      "pask_pav_i": "Valstybinio vandenų fondo"
+    },
+    {
+      "_id": "d1f8778c-121a-4398-b052-ebe22981af0e",
+      "pask_tipas": 920,
+      "pask_pav_i": "Laisvos valstybinės žemės fondo"
+    },
+    {
+      "_id": "52008db4-39e2-4218-b7d4-e935bcda2757",
+      "pask_tipas": 940,
       "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "95fab933-26f6-4ecf-8c1f-d2344cf6c202",
+      "pask_tipas": 950,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "35729880-3ee1-4ea6-b6ba-adea935b4df6",
+      "pask_tipas": 952,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "46108314-bea8-4161-bc98-6cf1f91969eb",
+      "pask_tipas": 953,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "e2e70815-f10a-4e67-8dd6-10a03846ef98",
+      "pask_tipas": 954,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "fdd09dd0-3840-4e18-b309-f990d4ec7349",
+      "pask_tipas": 956,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "9866a055-2ce6-4f96-824f-77a5f03232fb",
+      "pask_tipas": 957,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "9bbec7d2-b37d-45ca-b397-80b77c1c64c0",
+      "pask_tipas": 958,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "2e9932bb-5104-4ed3-ab1d-34ee7dba0b30",
+      "pask_tipas": 959,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "86503e3c-1833-43b1-a0b8-e7706420cbd2",
+      "pask_tipas": 960,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "8ccd49e8-e64e-47f1-9e97-c24f301c7ed8",
+      "pask_tipas": 966,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "4b5fcc2a-14a3-4340-a180-84261ffa87dd",
+      "pask_tipas": 967,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "c3148711-4ed3-471e-8b5d-3ffb545731d2",
+      "pask_tipas": 968,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "34536afd-9306-4fea-9cda-352d22351a64",
+      "pask_tipas": 970,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "43e13d3b-6438-4696-a939-0586f880e51f",
+      "pask_tipas": 972,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "c95477ab-2f1e-45af-8cf2-c084c239d0fe",
+      "pask_tipas": 978,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "a45ee9ed-b7ac-47de-b6e4-bb7421f26ea0",
+      "pask_tipas": 980,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "f478a625-4e70-432c-94f8-1e5cc0c8fc23",
+      "pask_tipas": 982,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "42efbd37-628e-4e71-ac50-77060772c1ba",
+      "pask_tipas": 990,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "5af0a831-6d00-4d8b-a57c-5126de4dfb28",
+      "pask_tipas": 992,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "06db41cd-ad3a-4d89-aa4a-779e04f31225",
+      "pask_tipas": 993,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "293d261c-17aa-464a-8355-f6f056d3d38e",
+      "pask_tipas": 994,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "318a30f3-c9bd-40e3-94b3-dc08f0daaf54",
+      "pask_tipas": 995,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "98adec99-3712-4a4c-92dc-91f15c1251e1",
+      "pask_tipas": 996,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "5981b227-7239-47ed-b98a-a450c01ed758",
+      "pask_tipas": 997,
+      "pask_pav_i": "Kita"
+    },
+    {
+      "_id": "08ef7e8d-ef0c-4dd4-ac1c-27f83827134b",
+      "pask_tipas": 999,
+      "pask_pav_i": "Tarpinė"
     }
   ]
 }

@@ -15,13 +15,18 @@ test('tools/list lists every tool, read-only, with its input schema', async () =
   const tools = (listed.result as { tools: Record<string, unknown>[] }).tools
   assert.deepEqual(
     tools.map((tool) => tool.name),
-    ['nt_building', 'nt_land_plot'],
+    ['nt_building', 'nt_land_plot', 'nt_buildings_find', 'nt_land_plots_find'],
   )
-  for (const tool of tools) {
+  const required = [['id'], ['id'], ['municipality'], ['municipality']]
+  tools.forEach((tool, i) => {
     assert.equal((tool.inputSchema as { type: string }).type, 'object')
-    assert.deepEqual((tool.inputSchema as { required: string[] }).required, ['id'])
+    assert.deepEqual((tool.inputSchema as { required: string[] }).required, required[i])
     assert.equal((tool.annotations as { readOnlyHint: boolean }).readOnlyHint, true)
-    assert.match(String(tool.description), /does not publish unique numbers|no unique numbers/)
+    assert.match(String(tool.description), /does not publish unique numbers/)
+  })
+  for (const find of tools.slice(2)) {
+    assert.match(String(find.description), /count is exact/)
+    assert.match(String(find.description), /a sample in the API's own order/)
   }
 })
 

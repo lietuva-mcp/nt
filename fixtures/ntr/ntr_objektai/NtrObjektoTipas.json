@@ -2,23 +2,213 @@
   "_data": [
     {
       "_id": "8cff05cf-4cbe-498c-a1e5-62ce2dc65ef6",
+      "obje_tipas": 10,
       "obje_pav": "Žemės sklypas"
     },
     {
+      "_id": "5e09a190-1241-4c2e-ac42-5f2d832ad579",
+      "obje_tipas": 11,
+      "obje_pav": "Žemės sklypo dalis"
+    },
+    {
       "_id": "5f9b1ddb-1582-49d2-bef4-80f809f02e7f",
+      "obje_tipas": 20,
       "obje_pav": "Gyvenamas pastatas"
     },
     {
+      "_id": "8d1a38c3-d51f-4521-9b7b-808fa345df77",
+      "obje_tipas": 22,
+      "obje_pav": "Negyvenamas pastatas"
+    },
+    {
+      "_id": "1033f4d4-9184-4f98-bd5b-9d44d78915f3",
+      "obje_tipas": 23,
+      "obje_pav": "Pastato dalis"
+    },
+    {
       "_id": "ac5ff0cc-6247-4045-ae97-b7c1b069041e",
+      "obje_tipas": 24,
       "obje_pav": "Mišrus pastatas"
     },
     {
+      "_id": "067e531b-ada0-4cdb-b933-1504a88c5292",
+      "obje_tipas": 26,
+      "obje_pav": "Sodo pastatas"
+    },
+    {
       "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c",
+      "obje_tipas": 28,
       "obje_pav": "Pagalbinis pastatas"
     },
     {
+      "_id": "14e8712d-2416-417f-a807-cd16122a76ed",
+      "obje_tipas": 30,
+      "obje_pav": "Oro uostas"
+    },
+    {
+      "_id": "1a5e6f3e-3651-4b69-a81c-49d33a50cb73",
+      "obje_tipas": 31,
+      "obje_pav": "Vandens uostas"
+    },
+    {
+      "_id": "4df6f29f-51d2-4d4a-a533-ad1faf242614",
+      "obje_tipas": 32,
+      "obje_pav": "Kiti transporto statiniai"
+    },
+    {
+      "_id": "d052a63a-d24f-480a-b55f-070a3e7d9fee",
+      "obje_tipas": 33,
+      "obje_pav": "Naftos tinklai"
+    },
+    {
+      "_id": "98af5a15-71b7-4a42-9a66-691671ec9355",
+      "obje_tipas": 34,
+      "obje_pav": "Ryšių (telekomunik.) tinklai"
+    },
+    {
+      "_id": "d830d4f6-51cc-4357-9e58-5be43d725826",
+      "obje_tipas": 35,
+      "obje_pav": "Hidrotechniniai statiniai"
+    },
+    {
+      "_id": "233b7c01-e3c4-456f-9f9e-9e5af4f802aa",
+      "obje_tipas": 36,
+      "obje_pav": "Sporto inžineriniai statiniai"
+    },
+    {
+      "_id": "baf0cf46-c16a-4b98-b0ba-9f4c3443e763",
+      "obje_tipas": 37,
+      "obje_pav": "Kiti inžineriniai tinklai"
+    },
+    {
+      "_id": "d7ccde1d-ad6c-4700-a1c8-ed8619b06097",
+      "obje_tipas": 46,
+      "obje_pav": "Inžineriniai tinklai"
+    },
+    {
+      "_id": "0a43d7d9-b441-4285-9737-4988da90c7af",
+      "obje_tipas": 48,
+      "obje_pav": "Susisiekimo komunikacijos"
+    },
+    {
+      "_id": "5c9a5a05-2323-4102-a21c-9c232adda0b3",
+      "obje_tipas": 49,
+      "obje_pav": "Kiti inžineriniai statiniai"
+    },
+    {
       "_id": "e24f5bc6-9a4e-439f-acd2-0de358cae278",
+      "obje_tipas": 62,
       "obje_pav": "Gyvenamoji patalpa"
+    },
+    {
+      "_id": "48e231cf-283c-4318-b73c-c11dea4fd880",
+      "obje_tipas": 64,
+      "obje_pav": "Negyvenamoji patalpa"
+    },
+    {
+      "_id": "af2dad73-deb8-40ff-bf1a-0922ed4c7097",
+      "obje_tipas": 70,
+      "obje_pav": "Kelias"
+    },
+    {
+      "_id": "f98b3f5a-0c16-415b-90ad-752dbcc4bda0",
+      "obje_tipas": 72,
+      "obje_pav": "Aikštelė"
+    },
+    {
+      "_id": "38a50827-838c-4333-bf2f-ffcb33939b09",
+      "obje_tipas": 74,
+      "obje_pav": "Pėsčiųjų takas"
+    },
+    {
+      "_id": "341703e3-2461-495c-91f3-12a1e84fb59f",
+      "obje_tipas": 76,
+      "obje_pav": "Dviračių takas"
+    },
+    {
+      "_id": "419e77ff-6ae2-4d92-a2a2-1f2391275c6f",
+      "obje_tipas": 78,
+      "obje_pav": "Kelias (gatvė)"
+    },
+    {
+      "_id": "ef767d5c-2176-4cb2-984f-4925bb0ea15b",
+      "obje_tipas": 80,
+      "obje_pav": "Geležinkelis"
+    },
+    {
+      "_id": "ff559490-9f87-4f66-beeb-96f5be70682e",
+      "obje_tipas": 82,
+      "obje_pav": "Platforma"
+    },
+    {
+      "_id": "a1f03c9b-7e83-4094-b2f4-2bf63414b1fd",
+      "obje_tipas": 84,
+      "obje_pav": "Peronas"
+    },
+    {
+      "_id": "60d0ed49-3c05-4770-a550-1fb9e56ccbe0",
+      "obje_tipas": 86,
+      "obje_pav": "Rampa"
+    },
+    {
+      "_id": "7fa52e80-028c-4d68-8fb9-7128c3bbc063",
+      "obje_tipas": 87,
+      "obje_pav": "Dujų tinklai"
+    },
+    {
+      "_id": "651d1276-77ae-4105-a705-870c2e9fa264",
+      "obje_tipas": 88,
+      "obje_pav": "Vandentiekio tinklai"
+    },
+    {
+      "_id": "d3c042ba-1f59-475a-b465-11ae458f203a",
+      "obje_tipas": 89,
+      "obje_pav": "Šilumos tinklai"
+    },
+    {
+      "_id": "5a1c40f1-6326-4ef0-9a33-425e87ff8e99",
+      "obje_tipas": 90,
+      "obje_pav": "Nuotekų šalinimo tinklai"
+    },
+    {
+      "_id": "2e26a301-3e02-4698-be88-f4c0782d15ee",
+      "obje_tipas": 91,
+      "obje_pav": "Elektros tinklai"
+    },
+    {
+      "_id": "a6b90864-d0f5-4ef0-894e-c67d090123f6",
+      "obje_tipas": 92,
+      "obje_pav": "Dujų rezervuaras"
+    },
+    {
+      "_id": "040d8fa9-7a90-4701-b967-18caee3c3956",
+      "obje_tipas": 93,
+      "obje_pav": "Gręžinys"
+    },
+    {
+      "_id": "b5e4ec92-fbac-4b95-a016-e2d333c952ea",
+      "obje_tipas": 94,
+      "obje_pav": "Vandentiekio rezervuarai"
+    },
+    {
+      "_id": "256c4cfd-cd09-42f0-aa79-bcdb520d1e80",
+      "obje_tipas": 95,
+      "obje_pav": "Vandentiekio bokštas"
+    },
+    {
+      "_id": "003e13b9-8818-4de1-96bd-5e03f48ed3fe",
+      "obje_tipas": 96,
+      "obje_pav": "Nuotekų rezervuaras"
+    },
+    {
+      "_id": "90d87e69-9147-45c6-bf2a-7680c883e38c",
+      "obje_tipas": 97,
+      "obje_pav": "Nuotekų valymo įrenginys"
+    },
+    {
+      "_id": "601cac43-f0a1-4125-9e84-01dddb398ed2",
+      "obje_tipas": 98,
+      "obje_pav": "Energijos gamybos statiniai"
     }
   ]
 }
