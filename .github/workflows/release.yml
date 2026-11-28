@@ -1,7 +1,7 @@
 name: release
 
 # A v* tag publishes that version to npm through trusted publishing (OIDC): no token is stored anywhere, and npm
-# attaches provenance. Bump the version, then push the tag vX.Y.Z; nothing else publishes.
+# attaches provenance. The Release agent bumps the version and pushes the tag; nothing else publishes.
 on:
   push:
     tags: ['v*']
@@ -32,5 +32,9 @@ jobs:
       - name: The tag names package.json's version
         run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
 
-      # prepublishOnly runs lint, test and build first.
-      - run: npm publish --access public
+      # prepublishOnly runs lint, test and build first. A version already on npm (a tag pushed after a person's first
+      # publish) is left as it is.
+      - name: Publish, unless this version is already on npm
+        run: |
+          spec="$(node -p "const p = require('./package.json'); p.name + '@' + p.version")"
+          if npm view "$spec" version > /dev/null 2>&1; then echo "$spec is already on npm"; else npm publish --access public; fi
