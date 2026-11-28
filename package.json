@@ -49,5 +49,18 @@
     "mcp",
     "model-context-protocol",
     "claude"
-  ]
+  ],
+  "lietuva": {
+    "domain": "registrucentras.lt",
+    "title": "Registrų centras",
+    "kind": "Nekilnojamojo turto registras",
+    "summary": "Find buildings and land plots by municipality, purpose, year or energy class, and read one by its id.",
+    "description": "The Real Estate Register's open data: a building's purpose, floors, years built and modernised, energy class and areas, a land plot's purpose, area and land use, and counts and lists of either in a municipality or eldership.",
+    "tags": [
+      "open data",
+      "registry",
+      "real estate"
+    ],
+    "dataLicence": "Registrų centras open data, CC BY 4.0"
+  }
 }
