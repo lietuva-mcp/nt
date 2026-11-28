@@ -1,0 +1,24 @@
+{
+  "_data": [
+    {
+      "_id": "8cff05cf-4cbe-498c-a1e5-62ce2dc65ef6",
+      "obje_pav": "Žemės sklypas"
+    },
+    {
+      "_id": "5f9b1ddb-1582-49d2-bef4-80f809f02e7f",
+      "obje_pav": "Gyvenamas pastatas"
+    },
+    {
+      "_id": "ac5ff0cc-6247-4045-ae97-b7c1b069041e",
+      "obje_pav": "Mišrus pastatas"
+    },
+    {
+      "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c",
+      "obje_pav": "Pagalbinis pastatas"
+    },
+    {
+      "_id": "e24f5bc6-9a4e-439f-acd2-0de358cae278",
+      "obje_pav": "Gyvenamoji patalpa"
+    }
+  ]
+}

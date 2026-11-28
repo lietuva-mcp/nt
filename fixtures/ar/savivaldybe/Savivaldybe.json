@@ -1,0 +1,34 @@
+{
+  "_data": [
+    {
+      "_id": "8e92c395-419b-4b57-8f0c-568358a80fb0",
+      "pavadinimas": "Vilniaus miesto",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b",
+      "pavadinimas": "Alytaus rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "1553d849-aca8-443b-8058-466ee43fdee4",
+      "pavadinimas": "Biržų rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73",
+      "pavadinimas": "Kaišiadorių rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "1b5fb270-80d5-485f-81ce-04ced55d318c",
+      "pavadinimas": "Kauno rajono",
+      "tipo_santrumpa": "sav."
+    },
+    {
+      "_id": "cfebd158-dc86-48a3-8a9e-1dee95c477cd",
+      "pavadinimas": "Šiaulių rajono",
+      "tipo_santrumpa": "sav."
+    }
+  ]
+}

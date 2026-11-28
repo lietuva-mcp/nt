@@ -1,0 +1,34 @@
+{
+  "_data": [
+    {
+      "_id": "6cfe2a79-a16b-4d70-8c62-7cc15c5ed8bc",
+      "pavadinimas": "Viršuliškių",
+      "tipo_santrumpa": "sen."
+    },
+    {
+      "_id": "2ff41606-a62b-4ec3-bb25-f8aaa3a3aa20",
+      "pavadinimas": "Raitininkų",
+      "tipo_santrumpa": "sen."
+    },
+    {
+      "_id": "b2fe82c4-6609-4da0-8c56-fe08f8924eda",
+      "pavadinimas": "Biržų miesto",
+      "tipo_santrumpa": "sen."
+    },
+    {
+      "_id": "ce887694-cf71-4cef-a920-5bc71237b601",
+      "pavadinimas": "Rumšiškių",
+      "tipo_santrumpa": "sen."
+    },
+    {
+      "_id": "eb1db622-2a83-42d1-bcc9-cae9d9bc909e",
+      "pavadinimas": "Ringaudų",
+      "tipo_santrumpa": "sen."
+    },
+    {
+      "_id": "1ae1fd8f-e35c-4086-a1f9-e63d72410e77",
+      "pavadinimas": "Raudėnų",
+      "tipo_santrumpa": "sen."
+    }
+  ]
+}

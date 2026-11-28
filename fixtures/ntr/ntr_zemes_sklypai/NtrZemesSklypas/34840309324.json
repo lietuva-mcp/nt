@@ -1,0 +1,35 @@
+{
+  "_data": [
+    {
+      "_id": "6532ae01-ce4e-4cc8-976d-db764f0d30c7",
+      "id": 34840309324,
+      "savivaldybe": {
+        "_id": "e9446f95-f805-40cb-89bf-e76c574b4b73"
+      },
+      "seniunija": {
+        "_id": "ce887694-cf71-4cef-a920-5bc71237b601"
+      },
+      "pask_tipas": {
+        "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324"
+      },
+      "naub_budas": [],
+      "sklypo_pl": 2.14,
+      "naudmenu_pl": 2.12,
+      "ariamas_pl": 0.5,
+      "sodu_pl": 0.0,
+      "pievu_pl": 1.62,
+      "misko_pl": 0.0,
+      "keliu_pl": 0.0,
+      "uzstatytas_pl": 0.0,
+      "vandens_pl": 0.0,
+      "kitos_z_pl": 0.02,
+      "zeldiniu_pl": 0.0,
+      "pelkiu_pl": 0.0,
+      "pazeistos_z_pl": 0.0,
+      "nenaudojamos_z_pl": 0.02,
+      "nusausintos_z_pl": 2.14,
+      "drekinamos_z_pl": 0.0,
+      "nasumo_balas": 49
+    }
+  ]
+}

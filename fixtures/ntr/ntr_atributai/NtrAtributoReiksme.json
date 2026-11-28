@@ -1,0 +1,2405 @@
+{
+  "_data": [
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Aliuminiai  su vieno stiklo paketu  ir dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7d6afe58-b23c-42be-9e5c-2850c8171aa0"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Dujinė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "A"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Stiklas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Dažai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Monolitinis betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Dujų silikato blokeliai su oro tarpu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Elektros kabelis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Beasbestis cementas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Akmenbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "94c77bc7-5e70-4d85-b3da-321352b4749a"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Yra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Asbestcementinės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Aliumininiai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Neapibrėžta"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 24,
+      "reik_pav_i": "Betono blokeliai su apšiltinamuoju sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 41,
+      "reik_pav_i": "Žvyras"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 24,
+      "reik_pav_i": "Skiedrų-cemento plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Gelžbetonio plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Variuotos arba cinkuotos skardos čerpės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Mediniai su vienu stiklo paketu ir dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "6f993e8f-0717-460a-ba31-2ed873a28c90"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Ypatingasis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "71c0760f-4554-43a5-b244-e841ca48c256"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "6f993e8f-0717-460a-ba31-2ed873a28c90"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "II grupės nesudėtingasis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Parketlentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 43,
+      "reik_pav_i": "Šiferis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "6f993e8f-0717-460a-ba31-2ed873a28c90"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "I grupės nesudėtingasis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 40,
+      "reik_pav_i": "Mediniai skydai su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Centrinis šildymas iš centralizuotų sistemų"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 26,
+      "reik_pav_i": "Betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Plastikiniai su vieno stiklo paketu  ir dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 26,
+      "reik_pav_i": "Medžio drožlių plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Gelžbetonio, monolito, akmens variantas su apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Medienos plaušo plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "be036277-e964-4b03-9627-f9dfc11cca0d"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Vietinis vandentiekis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Plytų mūras su oro tarpu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Stiklinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 48,
+      "reik_pav_i": "Medis su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Teraca"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Akmens plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Dekoratyvinis plytų mūras"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Faneruotos-laminuotos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Gelžbetonės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Ruberoidas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "F"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Drapiruota medžiaga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 37,
+      "reik_pav_i": "Tašai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Plastikinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Dekoratyvinis tinkas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Medžio drožlių plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Mišrios konstrukcijos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Gelžbetonio blokai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Gelžbetonio blokai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Kietmedžio parketas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Komunalinis nuotekų šalinimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Vietinė šildymo sistema"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Plastikiniai su trim stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 30,
+      "reik_pav_i": "Rąstai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 55,
+      "reik_pav_i": "Cementinės dailylentės su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7c0d1208-4e26-4083-8f9a-f5c3243f3463"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Yra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Betonas / blokai / šlakblokai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Mediniai skydai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Neapibrežta"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 38,
+      "reik_pav_i": "Lentos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 35,
+      "reik_pav_i": "Fotoelektriniai moduliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 25,
+      "reik_pav_i": "Presuotas kartonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Teptinė danga bitumo pagrindu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 33,
+      "reik_pav_i": "Akmens masė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 32,
+      "reik_pav_i": "Tentinis audinys"
+    },
+    {
+      "atri_kodas": {
+        "_id": "531bd00d-7f1d-4ae4-b782-85601e3d9757"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 32,
+      "reik_pav_i": "Plūktas molis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Minkštos medienos lentos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Keraminės plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 51,
+      "reik_pav_i": "Šiaudų briketai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Tinkas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 34,
+      "reik_pav_i": "Variuota arba cinkuota skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Plastikas su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Stiklo plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Faneruotos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Mineritinės ar kitos plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Mediniai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Medžiagų kombinacija"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Skiedrų-cemento plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 39,
+      "reik_pav_i": "Asbestcementis su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Metalinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Tapetai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Tuštuminiai betono blokeliai su oro tarpu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Tuštuminiai betono blokeliai su apšiltinamuoju sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Asbestcementis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Metalas su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 23,
+      "reik_pav_i": "Betono plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Plastikas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Medžiagų kombinacija su apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Dirbtinio akmens plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 27,
+      "reik_pav_i": "Šlakbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 43,
+      "reik_pav_i": "Šlakas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 27,
+      "reik_pav_i": "Medienos plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 46,
+      "reik_pav_i": "Apmūrytas betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 33,
+      "reik_pav_i": "Skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Dujų silikato blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 23,
+      "reik_pav_i": "Gelžbetonio plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Stiklo blokelių"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Asbocementinio šiferio lakštai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Relinas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Plastikas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 47,
+      "reik_pav_i": "Stiklas su karkasu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 32,
+      "reik_pav_i": "Medinis karkasas be užpildo"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Metalas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Monolitinis gelžbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 25,
+      "reik_pav_i": "Kita danga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Medinis karkasas su užpildu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Plastikiniai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "531bd00d-7f1d-4ae4-b782-85601e3d9757"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Kondicionavimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Karkasai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Metalinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Kitos medžiagos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "be036277-e964-4b03-9627-f9dfc11cca0d"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Komunalinis vandentiekis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Kiti"
+    },
+    {
+      "atri_kodas": {
+        "_id": "53f594a1-1bd9-478c-8927-c0ef3215d488"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Sutapdintas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Metalas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Metalas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 44,
+      "reik_pav_i": "Gruntas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Medis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Stiklo blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Medinė su apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Kietmedžio dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Karštas oras"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Šiluminių tinklų trasa"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Plytų mūras"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 39,
+      "reik_pav_i": "Polimeras"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Krosninis-dujinis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Dekoratyvinės plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Monolitinis gelžbetonis su apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "C"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Minkštos medienos parketas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 35,
+      "reik_pav_i": "Laminuotos plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "531bd00d-7f1d-4ae4-b782-85601e3d9757"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Vėdinimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Plastikinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Plastikinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 36,
+      "reik_pav_i": "Gontai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Aliuminiai  su dviejų stiklų paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 25,
+      "reik_pav_i": "Kompozitas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Vietinis nuotekų šalinimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Medžio drožlių plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 45,
+      "reik_pav_i": "Akmens masės plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Keraminės plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Akmens plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 24,
+      "reik_pav_i": "Stiklas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "be036277-e964-4b03-9627-f9dfc11cca0d"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 39,
+      "reik_pav_i": "Daugiasluoksnės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Parketas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Mediniai su dviejų stiklų paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 41,
+      "reik_pav_i": "Kitos medžiagos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 54,
+      "reik_pav_i": "Daugiasluoksnės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 35,
+      "reik_pav_i": "Aliuminio skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 28,
+      "reik_pav_i": "Medžio drožlių plokštės laminuotos-faneruotos kietmedžiu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 26,
+      "reik_pav_i": "Molis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "E"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Medinės lentelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Keraminės plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Medis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 27,
+      "reik_pav_i": "Akmenbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Tinkas, dažai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Medinės lapuočių-spygliuočių"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Kitos medžiagos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Mediniai su dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Kitos medžiagos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "531bd00d-7f1d-4ae4-b782-85601e3d9757"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Vėdinimas ir kondicionavimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Aliuminiai  su trim stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Gelžbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Elektriniai radiatoriai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Mediniai su vienu stiklo paketu ir vienu stiklu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Krosninis šildymas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 30,
+      "reik_pav_i": "Taketo grindų danga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Aliuminiai  su vieno stiklo paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Mediniai su vieno stiklo paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 30,
+      "reik_pav_i": "Nendrės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 33,
+      "reik_pav_i": "Kitos medžiagos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "A+"
+    },
+    {
+      "atri_kodas": {
+        "_id": "be036277-e964-4b03-9627-f9dfc11cca0d"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Komunalinis vandentiekis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Metalinės sijos su užpildu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Variuota arba cinkuota skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Tinkuota, kalta lapuočių-spygliuočių dailylentėmis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Asbestcemenčio lakštai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Dažai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Gelžbetoniniai poliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Mediniai su trim stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Medžiagų kombinacija"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Juoda skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "53f594a1-1bd9-478c-8927-c0ef3215d488"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Plokščiasis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 31,
+      "reik_pav_i": "Žolės danga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Akmuo"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Medinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "A++"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Gipso kartono plokštės klijuotos tapetais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 50,
+      "reik_pav_i": "Tentinis audinys"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Gipso betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 28,
+      "reik_pav_i": "Daugiasluoksnės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7d6afe58-b23c-42be-9e5c-2850c8171aa0"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Variuota cinkuota skarda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Natūralaus akmens plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Vietinė katilinė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Lapuočių-spygliuočių dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Neapibrėžta"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 11,
+      "reik_pav_i": "Plastikiniai su vieno stiklo paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 23,
+      "reik_pav_i": "Betono blokeliai su oro tarpu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Neapibrežtas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "53f594a1-1bd9-478c-8927-c0ef3215d488"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Kita konstrukcija"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Skarda necinkuota"
+    },
+    {
+      "atri_kodas": {
+        "_id": "bddb0eda-6678-4614-b8fd-9cbc5aa096d6"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Suskystintos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Centrinis šildymas iš kvart./raj. katilinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 34,
+      "reik_pav_i": "Poliuretanas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Keramika"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Medžio kamščio plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Metalinės sijos su užpildu ir apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 28,
+      "reik_pav_i": "Buto betonas su oro tarpu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Plytos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 29,
+      "reik_pav_i": "Buto betonas su apšiltinamuoju sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Šiaudai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 16,
+      "reik_pav_i": "Aliuminiai  su dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Termoizoliacinės plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Mediniai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "6f993e8f-0717-460a-ba31-2ed873a28c90"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Bitumas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Ruloninė danga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Molinės čerpės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "6f993e8f-0717-460a-ba31-2ed873a28c90"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Neypatingasis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 26,
+      "reik_pav_i": "Monolitinis gelžbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Stiklo plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 37,
+      "reik_pav_i": "Metalas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 36,
+      "reik_pav_i": "Medienos plaušo plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 42,
+      "reik_pav_i": "Gipso kartono plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 23,
+      "reik_pav_i": "Plastikas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Miesto ir vietinės kanalizacijos kombinacija"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Grupinė katilinė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 25,
+      "reik_pav_i": "Šiaudų briketai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Molis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "94c77bc7-5e70-4d85-b3da-321352b4749a"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 27,
+      "reik_pav_i": "Tolis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 40,
+      "reik_pav_i": "Skalda"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Kita  apdaila"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Betono blokeliai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7d6afe58-b23c-42be-9e5c-2850c8171aa0"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Dujinė-elektrinė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Metalas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7d6afe58-b23c-42be-9e5c-2850c8171aa0"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Elektrinė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 44,
+      "reik_pav_i": "Medinis apmūrytas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "71c0760f-4554-43a5-b244-e841ca48c256"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Yra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Laminuotos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 31,
+      "reik_pav_i": "Medinis karkasas su užpildu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Plastikiniai su vieno stiklo paketu  ir vienu stiklu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 22,
+      "reik_pav_i": "Cemento plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 14,
+      "reik_pav_i": "Medienos plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "B"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Akmenbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 34,
+      "reik_pav_i": "Asfaltas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Gelžbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 31,
+      "reik_pav_i": "Kiliminė danga"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Individuali centrinio šildymo sistema"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Lentos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Medinės lentos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 24,
+      "reik_pav_i": "Cementinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Aliuminiai  su vieno stiklo paketu  ir vienu stiklu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7c0d1208-4e26-4083-8f9a-f5c3243f3463"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Kartu vonia ir tualetas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Aliuminio lakštai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 10,
+      "reik_pav_i": "Bendroji centrinio šildymo sistema"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 13,
+      "reik_pav_i": "Plytų mūras su šilumą izoliuojančiu sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 21,
+      "reik_pav_i": "Gipso lakštai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 49,
+      "reik_pav_i": "Skiedrų-cemento plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "7c0d1208-4e26-4083-8f9a-f5c3243f3463"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "c2f656ec-65e6-4965-b7a0-26ddfdd574e6"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Medienos plaušo plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 12,
+      "reik_pav_i": "Plastikiniai su dviejų stiklų paketu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 38,
+      "reik_pav_i": "Sintetinis kaučiukas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 52,
+      "reik_pav_i": "Šlakbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Medis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 23,
+      "reik_pav_i": "Laminato plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 29,
+      "reik_pav_i": "Medžio drožlių plokštės laminuotos-faneruotos minkšta mediena"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Betoninės plytelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "bddb0eda-6678-4614-b8fd-9cbc5aa096d6"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 25,
+      "reik_pav_i": "Monolitinis betonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Gelžbetonio blokai su šilumą izoliuojančiu sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 20,
+      "reik_pav_i": "Molis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "53f594a1-1bd9-478c-8927-c0ef3215d488"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Šlaitinis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "9f0ad43f-66d5-4d21-98a6-d9ba53686f1d"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Akmuo"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Gipso kartonas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b3630c7a-2328-4f63-af47-94650fb82a60"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Plastikiniai su dviem stiklais"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Linoleumas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Medinės dailylentės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "D"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 17,
+      "reik_pav_i": "Rąstai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Betono plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "be036277-e964-4b03-9627-f9dfc11cca0d"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Miesto ir vietinio vandentiekio kombinacija"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Kietmedžio lentos"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 45,
+      "reik_pav_i": "Karkasinis apmūrytas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 8,
+      "reik_pav_i": "Medis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Monolitinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 53,
+      "reik_pav_i": "Medienos plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "Nešildomas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 42,
+      "reik_pav_i": "Akmuo"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 38,
+      "reik_pav_i": "Polivinilchloridas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Medinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Skarda cinkuota"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Vietinis nuotekų šalinimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 36,
+      "reik_pav_i": "Molis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "391884bc-388e-4143-ad10-4da2c6ec7105"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Aliumininės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "4eebf585-3d55-42c4-ba41-27d609e74bf6"
+      },
+      "reik_reiksme": 9,
+      "reik_pav_i": "G"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 15,
+      "reik_pav_i": "Metalo lakštai"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "713bcef4-821d-43b5-9f89-05252f56f88f"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Vietinis centrinis šildymas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Monolitinis gelžbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b288114a-099c-4e5d-a952-0de2e6de46bd"
+      },
+      "reik_reiksme": 24,
+      "reik_pav_i": "Betono trinkelės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 28,
+      "reik_pav_i": "Skiedros"
+    },
+    {
+      "atri_kodas": {
+        "_id": "51f5c4cd-7537-4ab7-9d91-48c0bd6745e4"
+      },
+      "reik_reiksme": 4,
+      "reik_pav_i": "Komunalinis nuotekų šalinimas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "bddb0eda-6678-4614-b8fd-9cbc5aa096d6"
+      },
+      "reik_reiksme": 1,
+      "reik_pav_i": "Gamtinės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "02b900c7-5689-4147-8662-5fe5d7ff7598"
+      },
+      "reik_reiksme": 3,
+      "reik_pav_i": "Dekoratyvinis tinkas"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 37,
+      "reik_pav_i": "Laminato plokštės"
+    },
+    {
+      "atri_kodas": {
+        "_id": "53f594a1-1bd9-478c-8927-c0ef3215d488"
+      },
+      "reik_reiksme": 0,
+      "reik_pav_i": "Nėra"
+    },
+    {
+      "atri_kodas": {
+        "_id": "708c7611-7ac4-4442-9558-0a562bc6d99e"
+      },
+      "reik_reiksme": 6,
+      "reik_pav_i": "Gelžbetonio plokštės su apšiltinimu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b738b4b1-b6ea-4710-b97d-635b1b971976"
+      },
+      "reik_reiksme": 7,
+      "reik_pav_i": "Medinis karkasas be užpildo"
+    },
+    {
+      "atri_kodas": {
+        "_id": "975b22c2-b0aa-426c-90f3-54b5adae8fe1"
+      },
+      "reik_reiksme": 18,
+      "reik_pav_i": "Dujų silikato blokeliai su apšiltinamuoju sluoksniu"
+    },
+    {
+      "atri_kodas": {
+        "_id": "b7af493b-f1c1-40f4-a42e-68b5d55034d8"
+      },
+      "reik_reiksme": 5,
+      "reik_pav_i": "Skarda varinė, aliumininė"
+    },
+    {
+      "atri_kodas": {
+        "_id": "f9805f43-8033-49ae-90e7-20d2468ff1c8"
+      },
+      "reik_reiksme": 2,
+      "reik_pav_i": "Akmenbetonis"
+    },
+    {
+      "atri_kodas": {
+        "_id": "f9805f43-8033-49ae-90e7-20d2468ff1c8"
+      },
+      "reik_reiksme": 19,
+      "reik_pav_i": "Gelžbetonis"
+    }
+  ]
+}

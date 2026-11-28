@@ -1,0 +1,32 @@
+{
+  "_data": [
+    {
+      "_id": "b32d1f19-74bc-4b51-bb2e-b783203682fe",
+      "pask_pav_i": "Vienbučių"
+    },
+    {
+      "_id": "c61049a7-0947-4553-b329-92dddf7375e4",
+      "pask_pav_i": "Daugiabučių"
+    },
+    {
+      "_id": "ebe30b23-2802-4027-b582-9165bf02594b",
+      "pask_pav_i": "Gyvenamųjų (butų)"
+    },
+    {
+      "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080",
+      "pask_pav_i": "Pagalbinio ūkio"
+    },
+    {
+      "_id": "35c1675e-f4e4-4068-9962-dcb3e5c19324",
+      "pask_pav_i": "Žemės ūkio"
+    },
+    {
+      "_id": "25fcbf4f-9677-44f6-a68f-01e6e1decc59",
+      "pask_pav_i": "Miškų ūkio"
+    },
+    {
+      "_id": "318a30f3-c9bd-40e3-94b3-dc08f0daaf54",
+      "pask_pav_i": "Kita"
+    }
+  ]
+}

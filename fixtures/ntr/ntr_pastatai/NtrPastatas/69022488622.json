@@ -1,0 +1,58 @@
+{
+  "_data": [
+    {
+      "_id": "6b7edfb3-2b4f-4dad-8130-7dc27d5ac817",
+      "id": 69022488622,
+      "savivaldybe": {
+        "_id": "3e9cb110-6c90-4c2a-bace-3e290a5b667b"
+      },
+      "seniunija": {
+        "_id": "2ff41606-a62b-4ec3-bb25-f8aaa3a3aa20"
+      },
+      "statinio_kategorija": null,
+      "obje_tipas": {
+        "_id": "8e75677b-0e8f-463f-a70e-5df73f07bd7c"
+      },
+      "pask_tipas": {
+        "_id": "d9db6328-24c8-421b-9089-80c0e9ae5080"
+      },
+      "atr_uzstatytas_plotas": 36.0,
+      "bendras_plotas": 0.0,
+      "naudingas_plotas": null,
+      "gyv_plotas": 0.0,
+      "verslo_plotas": null,
+      "pagalb_nenaud_plotas": null,
+      "pagalb_naud_plotas": null,
+      "rusiu_plotas": null,
+      "garazu_plotas": null,
+      "patalpu_kaip_atsir_nt_skaicius": null,
+      "gyv_pask_patalpu_sk": null,
+      "pastato_energ_naud_klase": null,
+      "aukstu_skaicius": 1,
+      "stat_pradzios_metai": null,
+      "stat_pabaigos_metai": 1955,
+      "modern_pradzios_metai": null,
+      "modern_pabaigos_metai": null,
+      "sildymas": null,
+      "vandentiekis": null,
+      "nuoteku_salinimas": null,
+      "dujos": null,
+      "karstas_vanduo": null,
+      "elektra": 1,
+      "virykle": null,
+      "vonios_kambarys": null,
+      "vedin_kondicionav": null,
+      "pamatai": 4,
+      "sienos": 30,
+      "stogo_konstrukcija": 2,
+      "stogo_danga": 28,
+      "perdanga": 3,
+      "isores_apdaila": 0,
+      "vidaus_apdaila": null,
+      "pertvaros": 0,
+      "grindys": 0,
+      "langai": 0,
+      "durys": 1
+    }
+  ]
+}
