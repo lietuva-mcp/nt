@@ -68,6 +68,7 @@ export function placeOf(id: string | null, places: Map<string, string>): string 
 }
 
 /** spec's every entry read by read, under its own name. */
-export function each<S, T>(spec: Record<string, S>, read: (s: S) => T): Record<string, T> {
-  return Object.fromEntries(Object.entries(spec).map(([name, s]) => [name, read(s)]))
+export function each<K extends string, S, T>(spec: Record<K, S>, read: (s: S) => T): Record<K, T> {
+  const entries = Object.entries(spec) as [K, S][]
+  return Object.fromEntries(entries.map(([name, s]) => [name, read(s)])) as Record<K, T>
 }

@@ -10,34 +10,37 @@ export type LandPlot = {
   eldership: string | null
   area_ha: number
   land_use_ha: {
-    farming_land: Record<string, number | null>
+    farming_land: Record<FarmingLand, number | null>
     forest: number | null
     roads: number | null
     built_up: number | null
     water: number | null
-    other_land: Record<string, number | null>
+    other_land: Record<OtherLand, number | null>
   }
   drained_ha: number | null
   irrigated_ha: number | null
   productivity_score: number | null
 }
 
+export type FarmingLand = keyof typeof FARMING_LAND
+export type OtherLand = keyof typeof OTHER_LAND
+
 /** Farming land and, of it, each kind, as the register breaks it down. */
-const FARMING_LAND: Record<string, string> = {
+const FARMING_LAND = {
   total: 'naudmenu_pl',
   arable: 'ariamas_pl',
   gardens: 'sodu_pl',
   meadows_and_pastures: 'pievu_pl',
-}
+} satisfies Record<string, string>
 
 /** Other land and, of it, each kind. */
-const OTHER_LAND: Record<string, string> = {
+const OTHER_LAND = {
   total: 'kitos_z_pl',
   trees_and_shrubs: 'zeldiniu_pl',
   swamps: 'pelkiu_pl',
   damaged: 'pazeistos_z_pl',
   unused: 'nenaudojamos_z_pl',
-}
+} satisfies Record<string, string>
 
 /** The score the register writes where it gives a plot none: 78,281 plots on 2026-11-28, and none below it. */
 const NO_SCORE = -1

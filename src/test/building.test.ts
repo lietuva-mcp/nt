@@ -1,82 +1,111 @@
 import assert from 'node:assert/strict'
 import { afterEach, test } from 'node:test'
 import { changed } from '#test/fake-register'
-import { closeWorlds, world } from '#test/world'
+import { assertNotJson, groupsIn, labelsIn, sourceIn } from '#test/markdown'
+import { closeWorlds, READ_ON, world } from '#test/world'
 
 afterEach(closeWorlds)
 
 const BUILDINGS = 'ntr/ntr_pastatai/NtrPastatas'
 
 /** A house finished in 2024 (saved 2026-11-28): every part the register describes, each code named. */
-const HOUSE = {
-  id: '64734229290313',
-  type: 'Gyvenamas pastatas',
-  purpose: 'Vienbučių',
-  structure_category: 'Neypatingasis',
-  municipality: 'Kauno rajono sav.',
-  eldership: 'Ringaudų sen.',
-  floors: 1,
-  construction_started: 2023,
-  construction_completed: 2024,
-  energy_class: 'A++',
-  area_m2: { built_up: 120, total: 95.24, useful: 95.24, living: 79.93, auxiliary_useful: 15.31 },
-  utilities: {
-    heating: 'Individuali centrinio šildymo sistema',
-    water_supply: 'Komunalinis vandentiekis',
-    sewage: 'Komunalinis nuotekų šalinimas',
-    gas: 'Nėra',
-    hot_water: 'Yra',
-    electricity: 'Yra',
-    stove: 'Elektrinė',
-    bathroom: 'Yra',
-    ventilation_and_conditioning: 'Vėdinimas',
-  },
-  materials: {
-    foundation: 'Betonas',
-    walls: 'Blokeliai',
-    partitions: 'Gipso kartonas',
-    roof_frame: 'Šlaitinis',
-    roofing: 'Metalas',
-    ceiling: 'Medis',
-    floor: 'Parketas',
-    exterior_finish: 'Dekoratyvinis tinkas',
-    interior_finish: 'Dažai',
-    windows: 'Plastikiniai',
-    doors: 'Faneruotos',
-  },
-}
+const HOUSE = `## Building 64734229290313
+
+**Type:** Gyvenamas pastatas
+**Purpose:** Vienbučių
+**Structure category:** Neypatingasis
+**Municipality:** Kauno rajono sav.
+**Eldership:** Ringaudų sen.
+**Floors:** 1
+**Construction started:** 2023
+**Construction completed:** 2024
+**Modernisation started:** —
+**Modernisation completed:** —
+**Energy class:** A++
+
+### Areas (m²)
+
+**Built-up:** 120
+**Total:** 95.24
+**Useful:** 95.24
+**Living:** 79.93
+**Business:** —
+**Auxiliary useful:** 15.31
+**Auxiliary non-useful:** —
+**Cellars:** —
+**Garages:** —
+
+### Utilities
+
+**Heating:** Individuali centrinio šildymo sistema
+**Water supply:** Komunalinis vandentiekis
+**Sewage:** Komunalinis nuotekų šalinimas
+**Gas:** Nėra
+**Hot water:** Yra
+**Electricity:** Yra
+**Stove:** Elektrinė
+**Bathroom:** Yra
+**Ventilation and conditioning:** Vėdinimas
+
+### Materials
+
+**Foundation:** Betonas
+**Walls:** Blokeliai
+**Partitions:** Gipso kartonas
+**Roof frame:** Šlaitinis
+**Roofing:** Metalas
+**Ceiling:** Medis
+**Floor:** Parketas
+**Exterior finish:** Dekoratyvinis tinkas
+**Interior finish:** Dažai
+**Windows:** Plastikiniai
+**Doors:** Faneruotos
+
+_Source: Registrų centras, Nekilnojamojo turto registras (get.data.gov.lt datasets/gov/rc/ntr/ntr_pastatai, named by its classifiers and the Adresų registras), CC BY 4.0, read ${READ_ON}._`
 
 /** A log outbuilding of 1955: the register holds its frame and little else, and an area of 0 is its 0. */
 const OUTBUILDING = {
-  id: '69022488622',
-  type: 'Pagalbinis pastatas',
-  purpose: 'Pagalbinio ūkio',
-  municipality: 'Alytaus rajono sav.',
-  eldership: 'Raitininkų sen.',
-  floors: 1,
-  construction_completed: 1955,
-  area_m2: { built_up: 36, total: 0, living: 0 },
-  utilities: { electricity: 'Yra' },
-  materials: {
-    foundation: 'Akmuo',
-    walls: 'Rąstai',
-    partitions: 'Nėra',
-    roof_frame: 'Šlaitinis',
-    roofing: 'Skiedros',
-    ceiling: 'Medis',
-    floor: 'Nėra',
-    exterior_finish: 'Nėra',
-    windows: 'Nėra',
-    doors: 'Medinės',
+  record: {
+    Type: 'Pagalbinis pastatas',
+    Purpose: 'Pagalbinio ūkio',
+    'Structure category': '—',
+    Municipality: 'Alytaus rajono sav.',
+    Eldership: 'Raitininkų sen.',
+    Floors: '1',
+    'Construction started': '—',
+    'Construction completed': '1955',
+    'Modernisation started': '—',
+    'Modernisation completed': '—',
+    'Energy class': '—',
   },
+  areas: { 'Built-up': '36', Total: '0', Living: '0' },
+  utilities: { Electricity: 'Yra', Heating: '—' },
+  materials: {
+    Foundation: 'Akmuo',
+    Walls: 'Rąstai',
+    Partitions: 'Nėra',
+    'Roof frame': 'Šlaitinis',
+    Roofing: 'Skiedros',
+    Ceiling: 'Medis',
+    Floor: 'Nėra',
+    'Exterior finish': 'Nėra',
+    'Interior finish': '—',
+    Windows: 'Nėra',
+    Doors: 'Medinės',
+  },
+}
+
+/** labels holds each of expected's, as expected says. */
+function assertHolds(labels: Map<string, string>, expected: Record<string, string>): void {
+  for (const [label, value] of Object.entries(expected))
+    assert.equal(labels.get(label), value, label)
 }
 
 test('a building is answered with every code named as the register names it', async () => {
   const { client, register } = await world()
   const answer = await client.call('nt_building', { id: '64734229290313' })
   assert.equal(answer.isError, false, answer.text)
-  const { source, ...building } = answer.json
-  assert.deepEqual(building, HOUSE)
+  assert.equal(answer.text, HOUSE)
   assert.equal(register.asked(`${BUILDINGS}?id=64734229290313&`), 1, register.seen.join(' '))
 })
 
@@ -84,25 +113,38 @@ test('a building the register holds little about is answered with only what it h
   const { client } = await world()
   const answer = await client.call('nt_building', { id: '69022488622' })
   assert.equal(answer.isError, false, answer.text)
-  const { source, ...building } = answer.json
-  assert.deepEqual(building, OUTBUILDING)
+  assert.match(answer.text, /^## Building 69022488622\n\n/)
+  assertHolds(labelsIn(answer.text, null), OUTBUILDING.record)
+  assertHolds(labelsIn(answer.text, 'Areas (m²)'), OUTBUILDING.areas)
+  assertHolds(labelsIn(answer.text, 'Utilities'), OUTBUILDING.utilities)
+  assertHolds(labelsIn(answer.text, 'Materials'), OUTBUILDING.materials)
+  // Premises it has none of: a heading over no values says nothing.
+  assert.deepEqual(groupsIn(answer.text), ['Areas (m²)', 'Utilities', 'Materials'])
 })
 
 test('a block of flats has its premises counted and its category named', async () => {
   const { client } = await world()
   const answer = await client.call('nt_building', { id: '78915369717233272' })
   assert.equal(answer.isError, false, answer.text)
-  assert.equal(answer.json.type, 'Mišrus pastatas')
-  assert.equal(answer.json.purpose, 'Daugiabučių')
-  assert.equal(answer.json.structure_category, 'Ypatingasis')
-  assert.equal(answer.json.municipality, 'Vilniaus miesto sav.')
-  assert.equal(answer.json.floors, 12)
-  assert.deepEqual(answer.json.premises, { separate_properties: 64, residential: 60 })
+  assertHolds(labelsIn(answer.text, null), {
+    Type: 'Mišrus pastatas',
+    Purpose: 'Daugiabučių',
+    'Structure category': 'Ypatingasis',
+    Municipality: 'Vilniaus miesto sav.',
+    Floors: '12',
+  })
+  assert.deepEqual(
+    labelsIn(answer.text, 'Premises'),
+    new Map([
+      ['Separate properties', '64'],
+      ['Residential', '60'],
+    ]),
+  )
   assert.equal(
-    (answer.json.utilities as Record<string, string>).heating,
+    labelsIn(answer.text, 'Utilities').get('Heating'),
     'Bendroji centrinio šildymo sistema',
   )
-  assert.equal((answer.json.materials as Record<string, string>).roofing, 'Tolis')
+  assert.equal(labelsIn(answer.text, 'Materials').get('Roofing'), 'Tolis')
 })
 
 // The open data's ids run to 17 digits, past the 2^53 a JSON number holds exactly.
@@ -110,7 +152,7 @@ test('an id longer than a JSON number holds keeps every digit, asked and answere
   const { client, register } = await world()
   const answer = await client.call('nt_building', { id: '78915369717233272' })
   assert.equal(answer.isError, false, answer.text)
-  assert.equal(answer.json.id, '78915369717233272')
+  assert.match(answer.text, /^## Building 78915369717233272\n/)
   assert.equal(register.asked('id=78915369717233272&'), 1, register.seen.join(' '))
 })
 
@@ -118,7 +160,7 @@ test('an id sent as a number is taken while a JSON number holds it exactly, and 
   const { client, register } = await world()
   const taken = await client.call('nt_building', { id: 69022488622 })
   assert.equal(taken.isError, false, taken.text)
-  assert.equal(taken.json.id, '69022488622')
+  assert.match(taken.text, /^## Building 69022488622\n/)
   register.seen.length = 0
   // As an agent's JSON number arrives: rounded to the nearest double, 78915369717233280.
   const refused = await client.call('nt_building', { id: Number('78915369717233272') })
@@ -127,12 +169,20 @@ test('an id sent as a number is taken while a JSON number holds it exactly, and 
   assert.equal(register.seen.length, 0)
 })
 
-test('every answer credits the dataset and its licence', async () => {
+test('every answer credits the dataset and its licence on its last line, with the day it was read', async () => {
   const { client } = await world()
   const answer = await client.call('nt_building', { id: '69022488622' })
-  assert.match(String(answer.json.source), /^Registrų centras/)
-  assert.match(String(answer.json.source), /datasets\/gov\/rc\/ntr\/ntr_pastatai/)
-  assert.match(String(answer.json.source), /CC BY 4\.0/)
+  const source = sourceIn(answer.text)
+  assert.match(source, /^_Source: Registrų centras/)
+  assert.match(source, /datasets\/gov\/rc\/ntr\/ntr_pastatai/)
+  assert.match(source, /, CC BY 4\.0, read 2026-11-28\._$/)
+})
+
+test('no building answer is JSON', async () => {
+  const { client } = await world()
+  for (const id of ['64734229290313', '69022488622', '78915369717233272', '12345', 'abc']) {
+    assertNotJson((await client.call('nt_building', { id })).text)
+  }
 })
 
 test('an id the open data has no building under is an error saying so', async () => {
@@ -183,16 +233,16 @@ test('a code the register has no name for is answered as its code, not dropped o
   register.planted.set(`${BUILDINGS}/1001`, changed(path, { id: 1001, sienos: 99 }))
   const answer = await client.call('nt_building', { id: '1001' })
   assert.equal(answer.isError, false, answer.text)
-  assert.equal((answer.json.materials as Record<string, string>).walls, 'kodas 99')
+  assert.equal(labelsIn(answer.text, 'Materials').get('Walls'), 'kodas 99')
 })
 
-test('a year 0 is no year, and is left out', async () => {
+test('a year 0 is no year, and is answered as none', async () => {
   const { client, register } = await world()
   const path = `${BUILDINGS}/69022488622.json`
   register.planted.set(`${BUILDINGS}/1002`, changed(path, { id: 1002, stat_pabaigos_metai: 0 }))
   const answer = await client.call('nt_building', { id: '1002' })
   assert.equal(answer.isError, false, answer.text)
-  assert.equal('construction_completed' in answer.json, false, answer.text)
+  assert.equal(labelsIn(answer.text, null).get('Construction completed'), '—', answer.text)
 })
 
 test('a row that is not the one asked for is an error, never another building answered', async () => {

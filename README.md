@@ -17,8 +17,10 @@ Zero dependencies: Node's own `fetch`, and nothing else.
 | `nt_building` | One building by its id: type and purpose, structure category, municipality and eldership, floors, the years its construction started and was completed and of any modernisation, energy performance class, areas in m², premises formed in it, utilities (heating, water supply, sewage, gas, hot water, electricity, stove, bathroom, ventilation) and the materials of its foundation, walls, partitions, roof, ceiling, floor, finishes, windows and doors. |
 | `nt_land_plot` | One land plot by its id: purpose, municipality and eldership, area, land use in hectares (farming land and of it arable land, gardens, meadows; forest, roads, built-up land, water; other land and of it trees, swamps, damaged and unused land), drained and irrigated land, and the productivity score of its farming land. |
 
-Values are the register's own Lithuanian names, every code decoded by the register's classifiers: walls `19` is
-`Blokeliai`, energy class `1` is `A++`. A part the register does not describe is left out.
+The answer is Markdown: a heading naming the id, `**Label:** value` lines under a heading per group (areas,
+premises, utilities, materials; a plot's land use), and the source on the last line. Values are the register's own
+Lithuanian names, every code decoded by the register's classifiers: walls `19` is `Blokeliai`, energy class `1` is
+`A++`. A part the register does not describe is `—`; a building's group it describes no part of is left out.
 
 **The id is the open data's own.** The open data lists each building and plot under an id of its own, 11 to 17
 digits, that no document carries. It does not publish unique numbers (unikalus Nr., such as `4400-1234-5678`),
@@ -82,9 +84,9 @@ The register is Registrų centras' open data, published on [get.data.gov.lt](htt
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as its pages on data.gov.lt say: the buildings
 ([1812](https://data.gov.lt/datasets/1812/)), the land plots ([1811](https://data.gov.lt/datasets/1811/)) and the
 classifiers they are named by ([1895](https://data.gov.lt/datasets/1895/), [1896](https://data.gov.lt/datasets/1896/),
-[1897](https://data.gov.lt/datasets/1897/)). Every answer carries its attribution in a `source` field, such as
-`Registrų centras, Nekilnojamojo turto registras: datasets/gov/rc/ntr/ntr_pastatai, named by its classifiers and the
-Adresų registras (open data, get.data.gov.lt, CC BY 4.0)`. Pass it on with what you use.
+[1897](https://data.gov.lt/datasets/1897/)). Every answer carries its attribution on its last line, such as
+`_Source: Registrų centras, Nekilnojamojo turto registras (get.data.gov.lt datasets/gov/rc/ntr/ntr_pastatai, named by
+its classifiers and the Adresų registras), CC BY 4.0, read 2026-11-28._`. Pass it on with what you use.
 
 ---
 

@@ -15,10 +15,10 @@ const INSTRUCTIONS =
 /** The server config describes. Both tools share one API client, so they share one pace. */
 export function serverFor(config: Config): McpServer {
   const api = new Spinta(originOf(config.api), config.pace, config.userAgent)
-  const register = new Register(api)
+  const reading = { register: new Register(api), clock: config.clock }
   return new McpServer({ name: 'nt', version: VERSION, instructions: INSTRUCTIONS }, [
-    buildingTool(register),
-    landPlotTool(register),
+    buildingTool(reading),
+    landPlotTool(reading),
   ])
 }
 

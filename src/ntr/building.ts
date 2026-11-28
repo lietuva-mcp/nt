@@ -25,17 +25,22 @@ export type Building = {
   modernisation_started: number | null
   modernisation_completed: number | null
   energy_class: string | null
-  area_m2: Record<string, number | null> | null
-  premises: Record<string, number | null> | null
-  utilities: Record<string, string | null> | null
-  materials: Record<string, string | null> | null
+  area_m2: Record<Area, number | null> | null
+  premises: Record<Premises, number | null> | null
+  utilities: Record<Utility, string | null> | null
+  materials: Record<Material, string | null> | null
 }
+
+export type Area = keyof typeof AREAS
+export type Premises = keyof typeof PREMISES
+export type Utility = keyof typeof UTILITIES
+export type Material = keyof typeof MATERIALS
 
 /** A field of the row, and the attribute whose values its codes are (NtrAtributas.atri_kodas). */
 type Coded = readonly [field: string, attribute: number]
 
 /** Each part by the register's own English name for its attribute, and the field holding its code. */
-const UTILITIES: Record<string, Coded> = {
+const UTILITIES = {
   heating: ['sildymas', 7],
   water_supply: ['vandentiekis', 8],
   sewage: ['nuoteku_salinimas', 9],
@@ -45,9 +50,9 @@ const UTILITIES: Record<string, Coded> = {
   stove: ['virykle', 19],
   bathroom: ['vonios_kambarys', 20],
   ventilation_and_conditioning: ['vedin_kondicionav', 34],
-}
+} satisfies Record<string, Coded>
 
-const MATERIALS: Record<string, Coded> = {
+const MATERIALS = {
   foundation: ['pamatai', 1],
   walls: ['sienos', 2],
   partitions: ['pertvaros', 3],
@@ -59,13 +64,13 @@ const MATERIALS: Record<string, Coded> = {
   interior_finish: ['vidaus_apdaila', 16],
   windows: ['langai', 12],
   doors: ['durys', 11],
-}
+} satisfies Record<string, Coded>
 
 const CATEGORY: Coded = ['statinio_kategorija', 322]
 const ENERGY_CLASS: Coded = ['pastato_energ_naud_klase', 323]
 
 /** Each area, in square metres, and the field holding it. */
-const AREAS: Record<string, string> = {
+const AREAS = {
   built_up: 'atr_uzstatytas_plotas',
   total: 'bendras_plotas',
   useful: 'naudingas_plotas',
@@ -75,12 +80,12 @@ const AREAS: Record<string, string> = {
   auxiliary_non_useful: 'pagalb_nenaud_plotas',
   cellars: 'rusiu_plotas',
   garages: 'garazu_plotas',
-}
+} satisfies Record<string, string>
 
-const PREMISES: Record<string, string> = {
+const PREMISES = {
   separate_properties: 'patalpu_kaip_atsir_nt_skaicius',
   residential: 'gyv_pask_patalpu_sk',
-}
+} satisfies Record<string, string>
 
 /** The building row describes; a row without its type or purpose is not one the register writes. */
 export function buildingFrom(row: Fields, names: Names): Building {

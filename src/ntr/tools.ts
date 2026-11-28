@@ -1,3 +1,4 @@
+import { answer, sourceLine } from '#mcp/markdown'
 import type { ToolAnnotations } from '#mcp/protocol'
 import type { Tool } from '#mcp/server'
 import { EXAMPLE_ID, idFrom } from '#ntr/args'
@@ -19,17 +20,20 @@ function readOnly(title: string): ToolAnnotations {
   }
 }
 
-/** An answer as JSON, a part the register leaves empty left out rather than written as null. */
-function withoutNulls(_key: string, value: unknown): unknown {
-  return value === null ? undefined : value
-}
+/** How each answer is written, said in both descriptions. */
+const MARKDOWN =
+  'The answer is Markdown: a heading naming the id, then **Label:** value lines under a heading per group, ' +
+  "every code in the register's own Lithuanian name for it, and the source on the last line."
 
 type Spec<T> = { name: string; title: string; description: string; kind: Kind<T> }
 
-function objectTool<T>(spec: Spec<T>, register: Register): Tool {
+/** What every tool reads with: the register, and the clock whose day an answer says it was read on. */
+export type Reading = { register: Register; clock: () => Date }
+
+function objectTool<T>(spec: Spec<T>, { register, clock }: Reading): Tool {
   return {
     name: spec.name,
-    description: `${spec.description} ${NOT_IN_THE_DATA}`,
+    description: `${spec.description} ${MARKDOWN} ${NOT_IN_THE_DATA}`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -44,13 +48,14 @@ function objectTool<T>(spec: Spec<T>, register: Register): Tool {
     },
     annotations: readOnly(spec.title),
     async handle(args, signal) {
-      const answer = await register.get(spec.kind, idFrom(args), signal)
-      return [{ type: 'text', text: JSON.stringify(answer, withoutNulls) }]
+      const object = await register.get(spec.kind, idFrom(args), signal)
+      const text = answer([...spec.kind.markdown(object), sourceLine(spec.kind.source, clock())])
+      return [{ type: 'text', text }]
     },
   }
 }
 
-export function buildingTool(register: Register): Tool {
+export function buildingTool(reading: Reading): Tool {
   return objectTool(
     {
       name: 'nt_building',
@@ -62,14 +67,15 @@ export function buildingTool(register: Register): Tool {
         'energy performance class, areas in m² (built-up, total, useful, living and more), premises formed in it, ' +
         'utilities (heating, water supply, sewage, gas, hot water, electricity, stove, bathroom, ventilation) and ' +
         'the materials of its foundation, walls, partitions, roof, ceiling, floor, finishes, windows and doors. ' +
-        "Values are the register's own Lithuanian names; a part the register does not describe is left out.",
+        'A part the register does not describe is —, and a group it describes no part of (premises, utilities, ' +
+        'materials) is left out.',
       kind: BUILDING,
     },
-    register,
+    reading,
   )
 }
 
-export function landPlotTool(register: Register): Tool {
+export function landPlotTool(reading: Reading): Tool {
   return objectTool(
     {
       name: 'nt_land_plot',
@@ -79,11 +85,10 @@ export function landPlotTool(register: Register): Tool {
         'open data, by the id the open data lists it under: its purpose, municipality and eldership, area, and its ' +
         'land use in hectares (farming land and of it arable land, gardens, meadows and pastures; forest, roads, ' +
         'built-up land, water; other land and of it trees and shrubs, swamps, damaged and unused land), drained and ' +
-        "irrigated land, and the productivity score of its farming land. Values are the register's own Lithuanian " +
-        'names; a part the register does not describe is left out, as is its way of use (naudojimo būdas), which ' +
-        'the open data leaves empty.',
+        'irrigated land, and the productivity score of its farming land. A part the register does not describe is ' +
+        '—; its way of use (naudojimo būdas), which the open data leaves empty, is not answered.',
       kind: LAND_PLOT,
     },
-    register,
+    reading,
   )
 }
