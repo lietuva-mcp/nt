@@ -8,6 +8,8 @@ the first one?", and it reads Registrų centras' open data on get.data.gov.lt.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** Nekilnojamojo turto registro atviri duomenys: pastato paskirtis, aukštai, statybos ir atnaujinimo metai, energinė klasė ir plotai, žemės sklypo paskirtis, plotas ir naudmenos. Galima ir suskaičiuoti, kiek jų yra savivaldybėje ar seniūnijoje. Kaip įsidiegti: [lietuva.dev/lt/mcp/nt](https://lietuva.dev/lt/mcp/nt).
+
 ---
 
 ## What it can do

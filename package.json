@@ -1,6 +1,7 @@
 {
   "name": "@lietuva-mcp/nt",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.lietuva-mcp/nt",
   "description": "Lithuania's Real Estate Register for Claude and any MCP client: a building's type, purpose, years, areas, energy class, utilities and materials, or a land plot's purpose, land use and soil productivity, from Registrų centras' open data. Zero dependencies.",
   "type": "module",
   "imports": {
@@ -36,7 +37,7 @@
     "type": "git",
     "url": "git+https://github.com/lietuva-mcp/nt.git"
   },
-  "homepage": "https://github.com/lietuva-mcp/nt",
+  "homepage": "https://lietuva.dev/mcp/nt",
   "bugs": {
     "url": "https://github.com/lietuva-mcp/nt/issues"
   },
@@ -48,7 +49,10 @@
     "open-data",
     "mcp",
     "model-context-protocol",
-    "claude"
+    "claude",
+    "mcp-server",
+    "lietuva",
+    "ai-agents"
   ],
   "lietuva": {
     "domain": "registrucentras.lt",

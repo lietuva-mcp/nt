@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/nt",
+  "title": "Registrų centras: real estate",
+  "description": "Lithuanian Real Estate Register: buildings and land plots by municipality, purpose or year.",
+  "websiteUrl": "https://lietuva.dev/mcp/nt",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/nt",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/nt",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
